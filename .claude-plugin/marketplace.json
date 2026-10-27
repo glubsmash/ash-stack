@@ -1,0 +1,12 @@
+{
+  "name": "ash-stack",
+  "owner": { "name": "Ash Curkpatrick" },
+  "plugins": [
+    {
+      "name": "ash-stack",
+      "source": "./",
+      "description": "Cross-domain skills for shaping work, evidence, and continuity.",
+      "category": "Productivity"
+    }
+  ]
+}
