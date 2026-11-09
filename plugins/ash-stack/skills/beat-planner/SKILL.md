@@ -5,8 +5,6 @@ description: Shape creative sequences when order, pacing, or reveals change what
 
 # Beat Planner
 
-Use when designing or reviewing how something unfolds and its order, pacing, reveal, or transition affects what the relevant person or system notices, understands, expects, or does next.
-
 Treat the sequence as creative material, not a container for tasks. Decide what should become noticed, understood, possible, or at stake over time, then shape the sequence to create that change. Look for a reveal, choice, response, shift, consequence, or pause when it serves the intent. Creativity can be quiet, practical, or system-level; do not force a narrative arc or drama.
 
 - Start from the intended change and constraints. Propose beats that serve them. Ask only when missing information could materially change the sequence; otherwise state a useful assumption.
