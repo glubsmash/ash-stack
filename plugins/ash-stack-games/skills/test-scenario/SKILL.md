@@ -11,7 +11,7 @@ Use this to plan scenarios for one feature during development. Many scenarios ar
 
 1. **State the requirement.** Write what the feature must do in one sentence, from the design and not from the code.
 2. **Define the failure conditions.** List each way the feature can fail. For each, write what the player or the game would show.
-3. **Write the scenarios.** Give each one a setup, an action, and an expected result. Take the expected result from the requirement. Never take it from running the code.
+3. **Write the scenarios.** Give each one a setup, an action, and an expected result. Take the expected result from the requirement, never from running the code.
 4. **Pair every "must not happen" with a "must happen".** The pair shows the check can see a break.
 5. **Run it first and confirm it fails.** Run each new scenario before the feature works. It must fail for the reason you expect. If it passes, the scenario is wrong.
 6. **Drop a bad scenario.** A scenario that mocks the thing it tests, depends on timing, or breaks when internals change gives false confidence.

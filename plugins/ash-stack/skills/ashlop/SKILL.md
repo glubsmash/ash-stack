@@ -17,6 +17,6 @@ Use this to make text clear on the first read. It follows the [style note](../..
 
 Stop when a rule makes a sentence worse. Clear meaning wins.
 
-**Re-pitch.** If the user says the text did not land, do not repeat it with simpler words. Give a little context, then the point, what it affects, and what you need from them.
+**Re-pitch.** If the user says the text did not land, do not repeat it in simpler words. Give brief context, the point, what it affects, and what you need.
 
 Return the rewritten text. Keep facts, numbers and intent. List cuts only if asked.
