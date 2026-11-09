@@ -1,6 +1,0 @@
-{
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "ash-stack",
-  "version": "1.0.0",
-  "description": "Cross-domain skills for shaping work, evidence, and continuity."
-}

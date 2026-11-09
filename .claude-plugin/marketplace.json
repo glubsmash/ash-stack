@@ -4,8 +4,14 @@
   "plugins": [
     {
       "name": "ash-stack",
-      "source": "./",
-      "description": "Cross-domain skills for shaping work, evidence, and continuity.",
+      "source": "./plugins/ash-stack",
+      "description": "Cross-domain skills for shaping work, evidence, intent, and clear writing.",
+      "category": "Productivity"
+    },
+    {
+      "name": "ash-stack-games",
+      "source": "./plugins/ash-stack-games",
+      "description": "Game skills for formal rules and test scenarios.",
       "category": "Productivity"
     }
   ]

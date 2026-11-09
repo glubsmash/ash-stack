@@ -5,7 +5,7 @@ description: Design test scenarios for a game feature or mechanic while it is be
 
 # Test Scenario
 
-Use this to plan scenarios for one feature during development. Many scenarios are fine here. [Test Lock](../test-lock/SKILL.md) later keeps only a few. [Journey Verifier](../../../ash-stack/skills/journey-verifier/SKILL.md) handles timing and changing conditions. [Test Environment](../test-environment/SKILL.md) builds the setup.
+Use this to plan scenarios for one feature during development. Many scenarios are fine here. [Test Lock](../test-lock/SKILL.md) later keeps only a few. Journey Verifier (in the `ash-stack` plugin) handles timing and changing conditions. [Test Environment](../test-environment/SKILL.md) builds the setup.
 
 **Together mode.** If the user asks to design the scenarios together, interview them first. Use the grilling skill if it is installed. Otherwise ask one round of numbered questions, each with your recommended answer, and wait for their reply. Then continue with the steps.
 

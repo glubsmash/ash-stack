@@ -10,7 +10,7 @@ Use this to turn many scenarios into a few permanent ones. [Test Scenario](../te
 1. **Collect the candidates.** List every scenario for the feature and the failure condition each one covers.
 2. **Group by failure mode.** Scenarios that catch the same failure are duplicates. Keep the strongest one of each group.
 3. **Prove each one catches a break.** Break the feature on purpose. The scenario must fail. If it still passes, cull it.
-4. **Interrogate the survivors.** Use [Interrogate](../../../ash-stack/skills/interrogate/SKILL.md) on the claim "these scenarios represent the feature". Look for a real break that none of them catches. If one gets through, add or swap a scenario.
+4. **Interrogate the survivors.** Use Interrogate (in the `ash-stack` plugin) on the claim "these scenarios represent the feature". Look for a real break that none of them catches. If one gets through, add or swap a scenario.
 5. **Lock one to three per feature.** Pick the ones that together cover the main failure modes. Record each in a feature entry: what it proves, how to run it, and which failure mode it covers.
 6. **Cull the rest.** Remove the other scenarios. Note the cull in the entry. Do not keep them "just in case".
 
