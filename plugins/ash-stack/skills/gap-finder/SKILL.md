@@ -1,6 +1,6 @@
 ---
 name: gap-finder
-description: Diagnose where an agent's interpretation or result first departed from what the user actually intended, then repair the shared reading. Use when the user signals a mismatch ("that's not what I meant", "technically right but…", "why did you change X?"), when a plan meets the wording but may miss the intended effect, or when an ambiguity could change scope, priority, preserved behavior, or success. Skip for routine preference tweaks. For checking whether outcome claims are supported, use Evidence Mapper instead.
+description: Find where an agent's reading or result first departed from what the user intended, then repair the shared reading. Use when the user signals a mismatch ("that's not what I meant", "technically right but…", "why did you change X?"), when a plan meets the wording but may miss the intended effect, or when an ambiguity could change scope, priority, preserved behavior, or success. Skip routine preference tweaks. To check whether outcome claims are supported, use Evidence Mapper. To state your reading before you act, use In My Words.
 ---
 
 # Gap Finder
