@@ -10,6 +10,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | Situation | Skill |
 |---|---|
 | Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
+| Task is unclear, large or easy to misread | [In My Words](../in-my-words/SKILL.md) |
 | Agent misread what I meant | [Gap Finder](../gap-finder/SKILL.md) |
 | Intent spans many messages or sessions | [Intent Log](../intent-log/SKILL.md) |
 | A change may affect connected things | [Impact Mapper](../impact-mapper/SKILL.md) |
@@ -27,7 +28,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 
 **Close calls**
 - Evidence Mapper finds support. Interrogate tries to break.
-- Gap Finder repairs a misreading after it happened. What Am I Saying prevents one.
+- In My Words shows the agent's reading before it acts. Gap Finder repairs a misreading after it happened. What Am I Saying sharpens the user's draft.
 - Impact Mapper traces effects of a change. Gap Finder checks what was meant.
 - Illustrate explains. Picture It makes the image.
 - Ashlop cleans text. What Am I Saying sharpens the idea.
