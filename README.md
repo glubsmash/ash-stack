@@ -1,11 +1,13 @@
 # Ash Stack
 
-Two plugins of small, cross-domain skills. Each skill is short and can be used alone. Ask for `$ash-stack:ash-stack` (or `$ash-stack-games:ash-stack-games`) to pick a workflow.
+Two plugins of small skills for shaping work. Each skill is short and can be used alone. Ask for `$ash-stack:ash-stack` (or `$ash-stack-games:ash-stack-games`) to pick a workflow.
 
 | Plugin | Skills |
 |---|---|
-| `ash-stack` (core) | Baton Pass, Beat Planner, Evidence Mapper, Gap Finder, Impact Mapper, Journey Verifier, Workflow Reset, Intent Log, Interrogate, Ashlop, Illustrate, Picture It, What Am I Saying |
+| `ash-stack` (core) | Baton Pass, Beat Planner, Evidence Mapper, Gap Finder, Impact Mapper, Journey Verifier, Workflow Reset, Intent Log, Interrogate, In My Words, What Am I Saying, Ashlop, Illustrate, Picture It, Mum Mode, Spring Clean, Recipe, Create Recipe |
 | `ash-stack-games` | Derive Rules, Apply Rules, Test Scenario, Test Lock, Test Environment |
+
+Each plugin also has a `recipe-book/`: saved paths through several skills for a known workflow. Core has 9 recipes (Orient, Merge Readiness, Scoped Change, Decision Batch, Explain, Pre-Merge Review, Handoff, Issue for Next Worker, Design Refinement). Games has 1 (Games Verify). Ask for `recipe` to run one, or `create-recipe` to write a new one.
 
 Skills follow the [style note](plugins/ash-stack/STYLE.md): simplified technical English and about 250 words or fewer. Parked ideas are in [BACKLOG.md](BACKLOG.md).
 
