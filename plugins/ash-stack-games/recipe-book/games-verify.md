@@ -1,0 +1,11 @@
+# Games Verify
+**When:** The user adds or changes a game mechanic and wants it verified.
+**Steps:**
+1. `derive-rules`: the state machines and the rules the mechanic must always keep.
+2. `test-scenario`: scenarios and failure conditions drawn from those rules.
+3. `journey-verifier` (from `ash-stack`): the scenarios where timing, choices or competing activity change the outcome.
+4. `test-environment`: the setup each scenario runs in, built and checked.
+5. `apply-rules`: the code checked against the rules, with any breaking sequence replayed.
+6. `test-lock`: one to three scenarios kept. Skip it until the feature is done.
+**Stop:** Each rule is in sync, updated, a bug, or blocked, and the evidence is listed.
+**Guardrails:** Change rules and tests only, not game code, unless the user asks for a fix. Never weaken a rule to make it pass.
