@@ -9,7 +9,7 @@ Use this to keep the user's intent in one place. Do not rely on memory of the ch
 
 The log is one append-only file, `.ash/intent.md`. Do not commit it. Add `.ash/` to `.gitignore` if it is missing.
 
-1. **Add a line when intent appears or changes.** Format: `date | intent | source | status`. The source points to the user's own words (a quote or message). Do not paraphrase it. Status is `active`, `done`, or `superseded`.
+1. **Add a line when intent appears or changes.** Format: `date | intent | source | status`. The source points to the user's own words (a quote or message). Do not paraphrase it. Status is `active`, `done`, or `superseded`. A "do not touch X" or "leave X as is" instruction is a `guardrail` line. It stays active until the user lifts it, and a handoff restates every active guardrail.
 2. **Never edit an old line.** When intent changes, add a new line and mark the old one `superseded by <date>`.
 3. **Read the log back at the start of work and after a change of direction.** Check the next step against the active lines before you act.
 4. **Promote repeated corrections.** If the user corrects the same thing twice, move it to the cheapest lasting enforcer: a test, then a lint rule, then a type, then a doc.
