@@ -1,12 +1,22 @@
 # Ash Stack
 
-Seven cross-domain skills, packaged as one plugin. Each skill can be selected independently; ask for `$ash-stack:ash-stack` to choose a suitable workflow. The router and individual skills are in `skills/`.
+Two plugins of small skills for shaping work. Each skill is short and can be used alone. Ask for `$ash-stack:ash-stack` (or `$ash-stack-games:ash-stack-games`) to pick a workflow.
+
+| Plugin | Skills |
+|---|---|
+| `ash-stack` (core) | Baton Pass, Beat Planner, Evidence Mapper, Gap Finder, Impact Mapper, Journey Verifier, Workflow Reset, Intent Log, Interrogate, In My Words, What Am I Saying, Ashlop, Illustrate, Picture It, Mum Mode, Spring Clean, Recipe, Create Recipe |
+| `ash-stack-games` | Derive Rules, Apply Rules, Test Scenario, Test Lock, Test Environment |
+
+Each plugin also has a `recipe-book/`: saved paths through several skills for a known workflow. Core has 9 recipes (Orient, Merge Readiness, Scoped Change, Decision Batch, Explain, Pre-Merge Review, Handoff, Issue for Next Worker, Design Refinement). Games has 1 (Games Verify). Ask for `recipe` to run one, or `create-recipe` to write a new one.
+
+Skills follow the [style note](plugins/ash-stack/STYLE.md): simplified technical English and about 250 words or fewer. Parked ideas are in [BACKLOG.md](BACKLOG.md).
 
 Install from GitHub in Codex:
 
 ```sh
 codex plugin marketplace add glubsmash/ash-stack
 codex plugin add ash-stack@ash-stack
+codex plugin add ash-stack-games@ash-stack
 ```
 
-For local development, use an absolute path to this directory as the marketplace source instead. Refresh the marketplace after source changes, and start a new chat to check discovery. Avoid keeping the same standalone skills enabled alongside the plugin: duplicate copies can lead to ambiguous selection.
+For local development, use an absolute path to this directory as the marketplace source instead. Refresh the marketplace after source changes, and start a new chat to check discovery. Avoid keeping the same standalone skills enabled alongside the plugins: duplicate copies can lead to ambiguous selection.

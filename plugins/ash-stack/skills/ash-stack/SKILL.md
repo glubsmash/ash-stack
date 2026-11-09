@@ -1,0 +1,39 @@
+---
+name: ash-stack
+description: Choose an ash-stack skill when the user asks to route a task through ash-stack, wants help picking a workflow, or the situation is unclear. Also routes game work to the ash-stack-games plugin.
+---
+
+# Ash Stack
+
+Match the situation to one skill, read it, and follow it within the user's scope. Use more than one only if each adds value. If several fit, start with the one that settles the biggest unknown. Do simple work directly.
+
+| Situation | Skill |
+|---|---|
+| Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
+| Task is unclear, large or easy to misread | [In My Words](../in-my-words/SKILL.md) |
+| Agent misread what I meant | [Gap Finder](../gap-finder/SKILL.md) |
+| Intent spans many messages or sessions | [Intent Log](../intent-log/SKILL.md) |
+| A change may affect connected things | [Impact Mapper](../impact-mapper/SKILL.md) |
+| A claim needs support | [Evidence Mapper](../evidence-mapper/SKILL.md) |
+| A claim must survive an attack | [Interrogate](../interrogate/SKILL.md) |
+| A check depends on timing or choices | [Journey Verifier](../journey-verifier/SKILL.md) |
+| Pacing or order changes the effect | [Beat Planner](../beat-planner/SKILL.md) |
+| Work is slow, costly or off course | [Workflow Reset](../workflow-reset/SKILL.md) |
+| Moving work to a new chat | [Baton Pass](../baton-pass/SKILL.md) |
+| Text is unclear or did not land | [Ashlop](../ashlop/SKILL.md) |
+| An idea needs an analogy or diagram | [Illustrate](../illustrate/SKILL.md) |
+| An idea needs a generated image | [Picture It](../picture-it/SKILL.md) |
+| Explaining to a curious non-expert | [Mum Mode](../mum-mode/SKILL.md) |
+| Old docs, fixtures or agent leftovers | [Spring Clean](../spring-clean/SKILL.md) |
+| A known workflow that needs several skills | [Recipe](../recipe/SKILL.md) |
+| Turning a workflow into a reusable recipe | [Create Recipe](../create-recipe/SKILL.md) |
+
+**Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` plugin if it is installed: `derive-rules`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`. If it is not installed, say so.
+
+**Close calls**
+- Evidence Mapper finds support. Interrogate tries to break.
+- In My Words shows the agent's reading before it acts. Gap Finder repairs a misreading after it happened. What Am I Saying sharpens the user's draft.
+- Impact Mapper traces effects of a change. Gap Finder checks what was meant.
+- Illustrate explains. Picture It makes the image. Mum Mode sets the audience.
+- This router picks one skill. Recipe runs a saved path through several.
+- Ashlop cleans text. What Am I Saying sharpens the idea.
