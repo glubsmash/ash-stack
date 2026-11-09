@@ -1,16 +1,33 @@
 ---
 name: ash-stack
-description: Choose an ash-stack skill when the user asks to route a task through ash-stack or wants help selecting one of its workflows.
+description: Choose an ash-stack skill when the user asks to route a task through ash-stack, wants help picking a workflow, or the situation is unclear. Also routes game work to the ash-stack-games plugin.
 ---
 
 # Ash Stack
 
-Identify the user's outcome and use the relevant skill below. Read its linked instructions and follow them within the user's requested scope. More than one may apply; use only those that add value. Handle straightforward work directly when none fits. The individual skills also remain independently discoverable and invocable.
+Match the situation to one skill, read it, and follow it within the user's scope. Use more than one only if each adds value. If several fit, start with the one that settles the biggest unknown. Do simple work directly.
 
-- [Beat Planner](../beat-planner/SKILL.md): shape a sequence where pacing, order, or reveals change what someone notices or does.
-- [Impact Mapper](../impact-mapper/SKILL.md): trace consequential effects of a change across connected behavior, roles, rules, or components.
-- [Evidence Mapper](../evidence-mapper/SKILL.md): match important claims to evidence and identify what remains uncertain.
-- [Gap Finder](../gap-finder/SKILL.md): diagnose and repair a consequential mismatch between intent and an agent's interpretation or result.
-- [Journey Verifier](../journey-verifier/SKILL.md): design or repair a journey check where timing, choices, or changing conditions affect the outcome.
-- [Workflow Reset](../workflow-reset/SKILL.md): reassess ongoing work when its direction, time, or cost is questioned.
-- [Baton Pass](../baton-pass/SKILL.md): transfer ongoing work to a new chat when requested or continuity is unreliable.
+| Situation | Skill |
+|---|---|
+| Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
+| Agent misread what I meant | [Gap Finder](../gap-finder/SKILL.md) |
+| Intent spans many messages or sessions | [Intent Log](../intent-log/SKILL.md) |
+| A change may affect connected things | [Impact Mapper](../impact-mapper/SKILL.md) |
+| A claim needs support | [Evidence Mapper](../evidence-mapper/SKILL.md) |
+| A claim must survive an attack | [Interrogate](../interrogate/SKILL.md) |
+| A check depends on timing or choices | [Journey Verifier](../journey-verifier/SKILL.md) |
+| Pacing or order changes the effect | [Beat Planner](../beat-planner/SKILL.md) |
+| Work is slow, costly or off course | [Workflow Reset](../workflow-reset/SKILL.md) |
+| Moving work to a new chat | [Baton Pass](../baton-pass/SKILL.md) |
+| Text is unclear or did not land | [Ashlop](../ashlop/SKILL.md) |
+| An idea needs an analogy or diagram | [Illustrate](../illustrate/SKILL.md) |
+| An idea needs a generated image | [Picture It](../picture-it/SKILL.md) |
+
+**Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` plugin if it is installed: `derive-rules`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`. If it is not installed, say so.
+
+**Close calls**
+- Evidence Mapper finds support. Interrogate tries to break.
+- Gap Finder repairs a misreading after it happened. What Am I Saying prevents one.
+- Impact Mapper traces effects of a change. Gap Finder checks what was meant.
+- Illustrate explains. Picture It makes the image.
+- Ashlop cleans text. What Am I Saying sharpens the idea.
