@@ -9,6 +9,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 
 | Situation | Skill |
 |---|---|
+| A gameplay request is about to become a rule or code | [Scene Check](../scene-check/SKILL.md) |
 | A gameplay system needs rules written down | [Derive Rules](../derive-rules/SKILL.md) |
 | Rules exist and the code changed or needs checking | [Apply Rules](../apply-rules/SKILL.md) |
 | A new feature needs tests, and how it fails | [Test Scenario](../test-scenario/SKILL.md) |
@@ -17,6 +18,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 
 **Close calls**
 - Derive Rules writes the rules. Apply Rules checks code against them.
+- Scene Check finds what one rule must depend on. Derive Rules writes down a whole system.
 - Test Scenario makes many candidates during development. Test Lock keeps a few at the end.
 - Test Scenario says what the setup must hold. Test Environment builds it.
 - To show a flow to the user as a clip, use Clip Proof (in the `ash-stack` plugin).

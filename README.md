@@ -5,7 +5,7 @@ Two plugins of small skills for shaping work. Each skill is short and can be use
 | Plugin | Skills |
 |---|---|
 | `ash-stack` (core) | Baton Pass, Beat Planner, Evidence Mapper, Gap Finder, Impact Mapper, Journey Verifier, Workflow Reset, Intent Log, Interrogate, In My Words, What Am I Saying, Ashlop, Illustrate, Picture It, Mum Mode, Spring Clean, Recipe Book, Create Recipe, Clip Proof, Teach Back |
-| `ash-stack-games` | Derive Rules, Apply Rules, Test Scenario, Test Lock, Test Environment |
+| `ash-stack-games` | Scene Check, Derive Rules, Apply Rules, Test Scenario, Test Lock, Test Environment |
 
 The `recipe-book` skill holds saved paths through several skills for a known workflow. It has 10 recipes (Orient, Merge Readiness, Scoped Change, Decision Batch, Explain, Pre-Merge Review, Handoff, Issue for Next Worker, Design Refinement, Games Verify, which needs `ash-stack-games`). Agents check it when a task looks like a known workflow. Use `create-recipe` to write a new one.
 
