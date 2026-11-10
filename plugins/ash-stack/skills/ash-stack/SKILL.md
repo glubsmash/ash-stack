@@ -27,6 +27,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | Old docs, fixtures or agent leftovers | [Spring Clean](../spring-clean/SKILL.md) |
 | A known workflow that needs several skills | [Recipe Book](../recipe-book/SKILL.md) |
 | Turning a workflow into a reusable recipe | [Create Recipe](../create-recipe/SKILL.md) |
+| Showing a flow, mechanic or interaction as a short clip | [Clip Proof](../clip-proof/SKILL.md) |
 
 **Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` plugin if it is installed: `derive-rules`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`. If it is not installed, say so.
 
@@ -35,5 +36,6 @@ Match the situation to one skill, read it, and follow it within the user's scope
 - In My Words shows the agent's reading before it acts. Gap Finder repairs a misreading after it happened. What Am I Saying sharpens the user's draft.
 - Impact Mapper traces effects of a change. Gap Finder checks what was meant.
 - Illustrate explains. Picture It makes the image. Mum Mode sets the audience.
+- Journey Verifier checks the flow. Clip Proof shows it.
 - This router picks one skill. Recipe Book runs a saved path through several.
 - Ashlop cleans text. What Am I Saying sharpens the idea.

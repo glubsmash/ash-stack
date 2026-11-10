@@ -19,5 +19,6 @@ Match the situation to one skill, read it, and follow it within the user's scope
 - Derive Rules writes the rules. Apply Rules checks code against them.
 - Test Scenario makes many candidates during development. Test Lock keeps a few at the end.
 - Test Scenario says what the setup must hold. Test Environment builds it.
+- To show a flow to the user as a clip, use Clip Proof (in the `ash-stack` plugin).
 
 **Not a game task?** Use the `ash-stack` plugin and its router. It covers intent, impact, evidence, attacking a claim, timing, clear writing and images.
