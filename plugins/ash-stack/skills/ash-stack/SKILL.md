@@ -25,7 +25,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | An idea needs a generated image | [Picture It](../picture-it/SKILL.md) |
 | Explaining to a curious non-expert | [Mum Mode](../mum-mode/SKILL.md) |
 | Old docs, fixtures or agent leftovers | [Spring Clean](../spring-clean/SKILL.md) |
-| A known workflow that needs several skills | [Recipe](../recipe/SKILL.md) |
+| A known workflow that needs several skills | [Recipe Book](../recipe-book/SKILL.md) |
 | Turning a workflow into a reusable recipe | [Create Recipe](../create-recipe/SKILL.md) |
 
 **Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` plugin if it is installed: `derive-rules`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`. If it is not installed, say so.
@@ -35,5 +35,5 @@ Match the situation to one skill, read it, and follow it within the user's scope
 - In My Words shows the agent's reading before it acts. Gap Finder repairs a misreading after it happened. What Am I Saying sharpens the user's draft.
 - Impact Mapper traces effects of a change. Gap Finder checks what was meant.
 - Illustrate explains. Picture It makes the image. Mum Mode sets the audience.
-- This router picks one skill. Recipe runs a saved path through several.
+- This router picks one skill. Recipe Book runs a saved path through several.
 - Ashlop cleans text. What Am I Saying sharpens the idea.
