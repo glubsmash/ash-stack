@@ -1,6 +1,6 @@
 ---
 name: recipe-book
-description: Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, shaping a structure, decisions for the user, or verifying a game mechanic; skip when one skill handles the task.
+description: Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, shaping a structure, decisions for the user, modeling a gameplay domain, or verifying a game mechanic; skip when one skill handles the task.
 ---
 
 # Recipe Book
@@ -26,4 +26,5 @@ Return the recipe's result, then the steps run, the steps skipped (with reason),
 - **Handoff.** Move work to a new lead or chat. `recipes/handoff.md`
 - **Issue for Next Worker.** An issue or comment with full context and tags. `recipes/issue-for-next-worker.md`
 - **Design Refinement.** The user trims, renames or reorders a proposed structure. `recipes/design-refinement.md`
+- **Domain Design.** A game design document or feature proposal needs an approved gameplay model. Needs `ash-stack-games`. `recipes/domain-design.md`
 - **Games Verify.** A game mechanic was added or changed and needs verifying. Needs `ash-stack-games`. `recipes/games-verify.md`

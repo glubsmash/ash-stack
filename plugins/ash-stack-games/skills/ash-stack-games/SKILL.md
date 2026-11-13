@@ -11,10 +11,13 @@ Match the situation to one skill, read it, and follow it within the user's scope
 |---|---|
 | A gameplay request is about to become a rule or code | [Scene Check](../scene-check/SKILL.md) |
 | A gameplay system needs rules written down | [Derive Rules](../derive-rules/SKILL.md) |
+| Agreed rules need state owners and allowed operations | [Domain Contract](../domain-contract/SKILL.md) |
 | Rules exist and the code changed or needs checking | [Apply Rules](../apply-rules/SKILL.md) |
 | A new feature needs tests, and how it fails | [Test Scenario](../test-scenario/SKILL.md) |
 | A finished feature has too many tests | [Test Lock](../test-lock/SKILL.md) |
 | A scenario needs a scene or setup | [Test Environment](../test-environment/SKILL.md) |
+
+**Domain modeling.** For a guided workflow from a game design document to an approved model, use Domain Design in Recipe Book (in `ash-stack`).
 
 **Close calls**
 - Derive Rules writes the rules. Apply Rules checks code against them.

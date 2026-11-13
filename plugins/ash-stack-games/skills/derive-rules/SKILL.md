@@ -11,6 +11,6 @@ Use this to turn how a system should play into rules you can check. Use [Apply R
 2. **Write each rule as an invariant.** Run [Scene Check](../scene-check/SKILL.md) on each rule taken from an example. An invariant is a statement that must always be true, in words the designer agrees with. If the model lacks a variable for it, add one. Never weaken a rule to make it hold.
 3. **List the actions.** Write every way the system can change as a named action. Add a "Done" action if the system correctly ends in a state with no moves.
 4. **Keep the map small.** Aim for 20 arrows or fewer. Shorten labels first. Hide a step only if every state stays reachable, and say what you hid.
-5. **Break it.** Search for an action sequence that violates a rule. Replay each one in the real game. If it does not happen there, the model is wrong. Fix the model.
+5. **Break it.** Search for an action sequence that violates a rule. Replay it if the game can run the behavior you modeled. If the replay does not reproduce the break, fix the model. For planned behavior, mark replay pending.
 
-Return the state machines, the invariants in plain words, the action list, and each breaking sequence with its replay result. Write in the [style note](../../STYLE.md) style.
+Return the state machines, the invariants in plain words, the action list, and each breaking sequence with its replay result or pending status. Write in the [style note](../../STYLE.md) style.
