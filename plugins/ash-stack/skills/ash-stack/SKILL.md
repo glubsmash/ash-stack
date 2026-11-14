@@ -14,6 +14,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | Agent misread what I meant | [Gap Finder](../gap-finder/SKILL.md) |
 | Intent spans many messages or sessions | [Intent Log](../intent-log/SKILL.md) |
 | A change may affect connected things | [Impact Mapper](../impact-mapper/SKILL.md) |
+| A result lacks context to show what happened | [Human Mode](../human-mode/SKILL.md) |
 | A claim needs support | [Evidence Mapper](../evidence-mapper/SKILL.md) |
 | A claim must survive an attack | [Interrogate](../interrogate/SKILL.md) |
 | A check depends on timing or choices | [Journey Verifier](../journey-verifier/SKILL.md) |
@@ -33,6 +34,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 **Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` plugin if it is installed: `scene-check`, `derive-rules`, `domain-contract`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`. If it is not installed, say so.
 
 **Close calls**
+- Human Mode observes what happened. Evidence Mapper assesses support. Journey Verifier designs the journey check.
 - Evidence Mapper finds support. Interrogate tries to break.
 - In My Words shows the agent's reading before it acts. Gap Finder repairs a misreading after it happened. What Am I Saying sharpens the user's draft.
 - Impact Mapper traces effects of a change. Gap Finder checks what was meant.
