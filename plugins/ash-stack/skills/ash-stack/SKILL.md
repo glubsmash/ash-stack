@@ -11,6 +11,8 @@ Match the situation to one skill, read it, and follow it within the user's scope
 |---|---|
 | Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
 | Task is unclear, large or easy to misread | [In My Words](../in-my-words/SKILL.md) |
+| An agent mistake or correction needs recording | [Correction Ledger](../correction-ledger/SKILL.md) |
+| Corrections need review for executable checks | [Guardrail Harvest](../guardrail-harvest/SKILL.md) |
 | Agent misread what I meant | [Gap Finder](../gap-finder/SKILL.md) |
 | Intent spans many messages or sessions | [Intent Log](../intent-log/SKILL.md) |
 | A change may affect connected things | [Impact Mapper](../impact-mapper/SKILL.md) |

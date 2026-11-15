@@ -1,6 +1,6 @@
 ---
 name: recipe-book
-description: Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, shaping a structure, decisions for the user, modeling a gameplay domain, or verifying a game mechanic; skip when one skill handles the task.
+description: Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task.
 ---
 
 # Recipe Book
@@ -17,6 +17,7 @@ Return the recipe's result, then the steps run, the steps skipped (with reason),
 
 ## Recipes
 
+- **Close and Harden.** Review corrections and turn approved candidates into checks. `recipes/close-and-harden.md`
 - **Orient.** "where are we", "what's the status", "what next". `recipes/orient.md`
 - **Merge Readiness.** Is a PR ready to merge; merge or follow up. `recipes/merge-readiness.md`
 - **Pre-Merge Review.** An independent review before a merge, and merge only if it passes. `recipes/pre-merge-review.md`
