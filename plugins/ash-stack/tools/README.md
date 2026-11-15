@@ -4,7 +4,7 @@ Run `python3 /path/to/ash-stack/plugins/ash-stack/tools/ash_stack.py` from the p
 
 ## Capture and review
 
-For each recognized mistake, provide a JSON object on standard input:
+For each recognized mistake, correction, or recurring error, provide a JSON object on standard input. If a required fact is not established, write `unknown` rather than guessing:
 
 ```sh
 python3 "$ASH" capture <<'JSON'
@@ -13,7 +13,7 @@ JSON
 python3 "$ASH" list issue-42
 ```
 
-Use a stable issue, PR, or sprint identifier shared by participating agents. `list` matches it exactly. Name related IDs in `evidence`; create another event for a later resolution. Events use independent random IDs and exclusive file creation. They live in the Git common directory, so linked worktrees share them without merge conflicts. This is local storage, not a backup or a team-wide database. Deleting the repository's Git storage deletes these events. Separate clones do not share them.
+Use a stable issue, PR, or sprint identifier shared by participating agents. `list` matches it exactly. Name related IDs in `evidence`; create another event for a later occurrence or resolution, including when the cause is unknown. Events use independent random IDs and exclusive file creation. They live in the Git common directory, so linked worktrees share them without merge conflicts. This is local storage, not a backup or a team-wide database. Deleting the repository's Git storage deletes these events. Separate clones do not share them.
 
 Do not capture secrets, raw messages, or unnecessary personal information. File permissions and the local machine's access policy still apply. Inspect and sanitize a separately prepared JSON file before running `python3 "$ASH" publish reviewed.json`. It must contain the same fields as capture plus `reviewed_by`. Publication creates a new file in `.ash-stack/corrections/`; inspect the result and Git diff before committing it. It never copies the raw event automatically. Use references to evidence appropriate for the repository's audience; do not publish private paths, secrets, or transcripts. A reviewer must decide whether a record is fit to share. The tool cannot detect sensitive content or establish consent.
 
