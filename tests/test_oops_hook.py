@@ -89,8 +89,10 @@ class HookWorkflow(unittest.TestCase):
         self.assertEqual(json.loads((candidates / 'decisions' / (candidate + '.json')).read_text())['event_id'], event_id)
 
     def test_packaging_and_work_item_scope(self):
-        manifest = json.loads((ROOT / 'plugins/ash-stack/plugin.json').read_text())
-        hook_file = ROOT / 'plugins/ash-stack' / manifest['extensions']['com.openai']['hooks'][0]
+        plugin_root = ROOT / 'plugins/ash-stack'
+        self.assertFalse((plugin_root / 'plugin.json').exists())
+        manifest = json.loads((plugin_root / '.codex-plugin/plugin.json').read_text())
+        hook_file = plugin_root / manifest['hooks']
         hooks = json.loads(hook_file.read_text())['hooks']
         self.assertEqual(set(hooks), {'UserPromptSubmit', 'Stop'})
         self.enable()

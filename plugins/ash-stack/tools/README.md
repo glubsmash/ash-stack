@@ -19,7 +19,7 @@ Do not capture secrets, raw messages, or unnecessary personal information. File 
 
 ## Opt into Codex correction candidates
 
-The plugin includes Codex `UserPromptSubmit` and `Stop` hooks. Refresh the plugin and trust its hook definition in Codex. Hook scripts must be present in the execution environment. Enable candidates per project by creating `.ash-stack/oops-hooks.json` at the Git worktree root:
+The plugin uses a Codex compatibility manifest for its `UserPromptSubmit` and `Stop` hooks. Codex currently skips these hooks when a portable root `plugin.json` is present; see [upstream issue 47925](https://github.com/openai/codex/issues/47925). Refresh the plugin and trust its hook definition in Codex. Hook scripts must be present in the execution environment. Enable candidates per project by creating `.ash-stack/oops-hooks.json` at the Git worktree root:
 
 ```json
 {"enabled": true, "work_item": "issue-42"}
