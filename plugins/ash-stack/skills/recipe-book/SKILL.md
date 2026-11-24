@@ -1,6 +1,6 @@
 ---
 name: recipe-book
-description: Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task.
+description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task."
 ---
 
 # Recipe Book
@@ -8,12 +8,12 @@ description: Check whether a saved recipe fits the task, and run it. Use at the 
 A recipe is an ordered set of ash-stack skills for one workflow. Match the task to an entry below, open its file, and run it. Use [Create Recipe](../create-recipe/SKILL.md) to add one.
 
 1. **Match.** Pick the entry whose situation fits. Name it in one line. If none fits, use the [router](../ash-stack/SKILL.md) and do not mention recipes.
-2. **Show the plan.** Copy the recipe's steps into the todo list word for word. A step you skip stays in the list as `skip: <reason>`. Do not drop a step without saying so.
-3. **Run the steps in order.** For each step, read that skill and follow it within the user's scope. Use only what the step says it returns. Keep a one-line result for each step.
-4. **Respect the stop line.** Stop at the recipe's "Stop" condition, or when the user stops you. Add no steps.
-5. **Carry guardrails.** Before any step that changes something, restate every active "do not touch" line from the [intent log](../intent-log/SKILL.md).
+2. **Set the path.** Follow the recipe's required steps and guardrails. For conditional steps, choose those that address the task's actual uncertainties and risks. Keep the user informed about meaningful choices; do not create a formal plan for a small task solely because a recipe exists.
+3. **Run the steps.** Read and follow each selected skill within the user's scope. Carry forward its relevant result. Revisit an earlier step when new evidence changes the design.
+4. **Respect the stop line.** Stop when the requested outcome and the recipe's applicable completion conditions are met, or when the user stops you. Follow the user's instructions and authorization for publishing, implementation, and approval.
+5. **Carry guardrails.** Before changing something, check the active "do not touch" instructions and accepted decisions relevant to the change.
 
-Return the recipe's result, then the steps run, the steps skipped (with reason), and the open questions. Write in the [style note](../../STYLE.md) style.
+Return the requested result, the meaningful open questions, and any material limits. Report skipped work when the user needs it to understand the result. Write in the [style note](../../STYLE.md) style.
 
 ## Recipes
 
@@ -27,5 +27,5 @@ Return the recipe's result, then the steps run, the steps skipped (with reason),
 - **Handoff.** Move work to a new lead or chat. `recipes/handoff.md`
 - **Issue for Next Worker.** An issue or comment with full context and tags. `recipes/issue-for-next-worker.md`
 - **Design Refinement.** The user trims, renames or reorders a proposed structure. `recipes/design-refinement.md`
-- **Domain Design.** A game design document or feature proposal needs an approved gameplay model. Needs `ash-stack-games`. `recipes/domain-design.md`
+- **Domain Design.** Define a gameplay feature, develop its spec, or prepare an implementation issue that needs a connected gameplay model. Needs `ash-stack-games`. `recipes/domain-design.md`
 - **Games Verify.** A game mechanic was added or changed and needs verifying. Needs `ash-stack-games`. `recipes/games-verify.md`

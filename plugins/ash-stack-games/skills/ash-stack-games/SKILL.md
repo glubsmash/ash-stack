@@ -17,7 +17,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | A finished feature has too many tests | [Test Lock](../test-lock/SKILL.md) |
 | A scenario needs a scene or setup | [Test Environment](../test-environment/SKILL.md) |
 
-**Domain modeling.** For a guided workflow from a game design document to an approved model, use Domain Design in Recipe Book (in `ash-stack`).
+**Feature and spec design.** To define a gameplay feature, develop its spec, or prepare an implementation issue, check Domain Design in Recipe Book (in `ash-stack`). Use it when the task needs a connected model; handle a simple, already-defined change directly.
 
 **Close calls**
 - Derive Rules writes the rules. Apply Rules checks code against them.

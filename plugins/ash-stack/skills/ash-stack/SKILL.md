@@ -28,7 +28,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | An idea needs a generated image | [Picture It](../picture-it/SKILL.md) |
 | Explaining to a curious non-expert | [Mum Mode](../mum-mode/SKILL.md) |
 | Old docs, fixtures or agent leftovers | [Spring Clean](../spring-clean/SKILL.md) |
-| A known workflow that needs several skills, such as gameplay domain modeling | [Recipe Book](../recipe-book/SKILL.md) |
+| Defining a gameplay feature or spec, or another known workflow needing several skills | [Recipe Book](../recipe-book/SKILL.md) |
 | Turning a workflow into a reusable recipe | [Create Recipe](../create-recipe/SKILL.md) |
 | Showing a flow, mechanic or interaction as a short clip | [Clip Proof](../clip-proof/SKILL.md) |
 | Learning a topic to mastery | [Teach Back](../teach-back/SKILL.md) |
