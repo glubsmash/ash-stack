@@ -19,7 +19,7 @@ python3 "$TREE" serve --open
 
 To bring a map from the prototype, use `init --from /path/to/map.json`. This copies the tree, notes, history, and placements. `init` creates the project map only if it is absent. Use `--project /path/to/project` before the subcommand to choose a project explicitly. The server prints its loopback URL. Use `serve --port 0` if the default port is in use. Stop it with Ctrl-C.
 
-To prompt discovery in a fresh agent session, add this optional line to the target project's root `AGENTS.md`.
+The ash-stack router picks up the installed skill when relevant work has a project map. For discovery outside the router, add this optional line to the target project's root `AGENTS.md`.
 
 > For project orientation, branch handoffs, or meaningful project outcomes, use the installed Project Tree skill and find the map at `.ash-stack/project-tree.json`.
 
@@ -50,6 +50,9 @@ An edit changes the supplied fields. If you pass `links`, include the full revie
 
 ## Storage
 
-Track `.ash-stack/project-tree.json` if the map belongs to the shared project. It holds the tree, recorded statuses, sources, conversation references, placement, and node history. Anyone who receives the file can read that content. Keep private conversation references and sensitive notes out of a shared map. Keep personal maps in a private project directory or ignore the exact map path in that project's local Git excludes. The app works without Obsidian or a hosted account.
+The map holds the tree, recorded statuses, sources, conversation references, placement, and node history. Anyone who receives the file can read that content. Keep private conversation references and sensitive notes out of a shared map.
+
+- **Share through Git.** Track `.ash-stack/project-tree.json`. Commit and push map changes on your working branch, then pull that branch on the other machine. The hidden directory is eligible for tracking. Keep `.ash/` covered by your existing ignore rule.
+- **Keep the map out of Git.** Add `/.ash-stack/project-tree.json` to `.git/info/exclude` in each clone while the map is untracked. Transfer the map through your approved private storage and put it at the same project-relative path on each machine. Use the latest copy before editing. Project Tree reads the local file on each machine.
 
 Prompt drafts, selection, and the viewport stay in the browser tab. Appearance and the Details panel state are remembered for the viewer URL. Project Tree does not use the uncommitted `.ash/` directory reserved by Intent Log and Baton Pass.
