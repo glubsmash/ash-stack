@@ -7,7 +7,7 @@ description: Choose an ash-stack skill when the user asks to route a task throug
 
 Match the situation to one skill, read it, and follow it within the user's scope. Use more than one only if each adds value. If several fit, start with the one that settles the biggest unknown. Do simple work directly.
 
-**Project Tree.** If the `ash-stack-project-tree:project-tree` skill is available, check for `.ash-stack/project-tree.json` at the project root during orientation, handoffs, or meaningful outcomes. Use the skill when the map exists and keep the selected workflow.
+**Project Tree.** With the `ash-stack-project-tree:project-tree` skill unavailable, use project maps only when the user asks for them. For orientation, handoffs, or meaningful outcomes, use the available skill alongside the selected workflow when `.ash-stack/project-tree.json` exists at the project root.
 
 | Situation | Skill |
 |---|---|
