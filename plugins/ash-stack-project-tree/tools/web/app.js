@@ -334,16 +334,18 @@ $("#undo").onclick = () => save({ action: "undo-tidy" }, () => canvas.fit());
 const details = $("#details");
 const detailsToggle = $("#toggle-details");
 const compactDetails = window.matchMedia("(max-width: 780px)");
-let detailsOpen;
+const detailsPreferenceKey = "project-tree-details";
+let detailsPreference = localStorage.getItem(detailsPreferenceKey);
 
 function syncDetails() {
-  const open = detailsOpen ?? !compactDetails.matches;
+  const open = detailsPreference === null ? !compactDetails.matches : detailsPreference === "open";
   details.hidden = !open;
   detailsToggle.setAttribute("aria-expanded", open);
 }
 
 detailsToggle.onclick = () => {
-  detailsOpen = details.hidden;
+  detailsPreference = details.hidden ? "open" : "closed";
+  localStorage.setItem(detailsPreferenceKey, detailsPreference);
   syncDetails();
 };
 compactDetails.addEventListener("change", syncDetails);

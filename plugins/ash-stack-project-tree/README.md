@@ -52,4 +52,4 @@ An edit changes the supplied fields. If you pass `links`, include the full revie
 
 Track `.ash-stack/project-tree.json` if the map belongs to the shared project. It holds the tree, recorded statuses, sources, conversation references, placement, and node history. Anyone who receives the file can read that content. Keep private conversation references and sensitive notes out of a shared map. Keep personal maps in a private project directory or ignore the exact map path in that project's local Git excludes. The app works without Obsidian or a hosted account.
 
-Prompt drafts, selection, and the viewport stay in the browser tab. Appearance is remembered for the viewer URL. Project Tree does not use the uncommitted `.ash/` directory reserved by Intent Log and Baton Pass.
+Prompt drafts, selection, and the viewport stay in the browser tab. Appearance and the Details panel state are remembered for the viewer URL. Project Tree does not use the uncommitted `.ash/` directory reserved by Intent Log and Baton Pass.
