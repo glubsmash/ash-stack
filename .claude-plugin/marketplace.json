@@ -13,6 +13,12 @@
       "source": "./plugins/ash-stack-games",
       "description": "Game skills for formal rules and test scenarios.",
       "category": "Productivity"
+    },
+    {
+      "name": "ash-stack-project-tree",
+      "source": "./plugins/ash-stack-project-tree",
+      "description": "Optional browser project maps and branch handoffs.",
+      "category": "Productivity"
     }
   ]
 }

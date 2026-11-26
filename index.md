@@ -1,6 +1,8 @@
 # Ash Stack
 
-Two plugins: [`ash-stack`](plugins/ash-stack) (core) and [`ash-stack-games`](plugins/ash-stack-games).
+The core plugins are [`ash-stack`](plugins/ash-stack) and [`ash-stack-games`](plugins/ash-stack-games).
+
+[Project Tree](plugins/ash-stack-project-tree/README.md) adds optional project maps and branch handoffs.
 
 Start with a router: [ash-stack](plugins/ash-stack/skills/ash-stack/SKILL.md) or [ash-stack-games](plugins/ash-stack-games/skills/ash-stack-games/SKILL.md).
 
