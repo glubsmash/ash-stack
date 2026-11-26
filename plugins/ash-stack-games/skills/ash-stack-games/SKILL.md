@@ -5,6 +5,8 @@ description: Choose an ash-stack-games skill when the user works on a game syste
 
 # Ash Stack Games
 
+When invoked directly, apply the **Project Tree** rule in the `ash-stack:ash-stack` router before selecting a game skill. Reuse any choice already made for this task.
+
 Match the situation to one skill, read it, and follow it within the user's scope. If several fit, start with the one that settles the biggest unknown. Do simple work directly.
 
 | Situation | Skill |
