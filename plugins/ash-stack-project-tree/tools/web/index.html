@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Tree</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="identity">
+      <span class="brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 12h3c3 0 2-6 5-6h2M10 12c3 0 2 6 5 6h2"/><circle cx="5" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/></svg></span>
+      <div><span class="product">Project Tree</span><h1 id="project-name">Loading map…</h1></div>
+    </div>
+    <nav class="map-actions" aria-label="Map controls">
+      <div class="views" role="group" aria-label="Map view">
+        <button type="button" id="current" aria-pressed="true">Current</button>
+        <button type="button" id="all" aria-pressed="false">All branches</button>
+      </div>
+      <button type="button" id="history">History</button>
+      <button type="button" id="reload">Reload</button>
+      <label class="appearance"><span class="sr-only">Appearance</span>
+        <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </label>
+    </nav>
+  </header>
+  <main class="workspace" id="workspace">
+    <div id="board" class="board" aria-label="Project tree canvas">
+      <div class="world"><svg class="edges" aria-hidden="true"></svg><div class="cards"></div></div>
+    </div>
+    <aside id="details" class="panel" aria-label="Branch details"></aside>
+    <div class="board-tools panel" role="group" aria-label="Canvas controls">
+      <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+      <output id="zoom-level">100%</output>
+      <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+      <button type="button" id="fit">Fit</button>
+      <button type="button" id="focus">Focus</button>
+      <button type="button" id="tidy">Tidy</button>
+      <button type="button" id="undo" disabled>Undo tidy</button>
+      <button type="button" id="toggle-details" aria-controls="details" aria-expanded="false">Details</button>
+    </div>
+    <p class="notice panel" id="notice" role="status" hidden></p>
+  </main>
+
+  <dialog id="node-editor" aria-labelledby="node-heading">
+    <form id="node-form">
+      <header class="dialog-head">
+        <div><h2 id="node-heading">Edit node</h2><p id="node-path"></p></div>
+        <button type="button" data-close class="icon-button" aria-label="Close">×</button>
+      </header>
+      <div class="dialog-body">
+        <label>Title<input name="title" maxlength="120" required autofocus></label>
+        <div class="two">
+          <label>Type<select name="type"></select></label>
+          <label>Recorded status<select name="status"></select></label>
+        </div>
+        <label>Summary<textarea name="summary" rows="2"></textarea></label>
+        <label>Context and notes<textarea name="detail" rows="4" placeholder="Record what changed, what remains open, or why work was parked."></textarea></label>
+        <label>Sources<textarea name="sources" rows="2" placeholder="One link or project-relative path per line"></textarea></label>
+        <label>Conversations<textarea name="conversations" rows="2" placeholder="One chat URL or codex:&lt;session UUID&gt; per line"></textarea></label>
+      </div>
+      <footer class="dialog-foot">
+        <span id="editor-status" role="status"></span>
+        <button type="button" data-close>Cancel</button><button class="primary" type="submit">Save to map</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog id="handoff" aria-labelledby="prompt-heading">
+    <header class="dialog-head">
+      <div><h2 id="prompt-heading">New session prompt</h2><p id="prompt-path"></p></div>
+      <button type="button" data-close class="icon-button" aria-label="Close">×</button>
+    </header>
+    <div class="dialog-body">
+      <label>What do you want to do?<textarea id="request" rows="2"></textarea></label>
+      <fieldset><legend>Include in the handoff</legend><div id="context"></div></fieldset>
+      <label>Editable prompt<textarea id="prompt-text" rows="12" spellcheck="false"></textarea></label>
+      <button type="button" id="regenerate" hidden>Apply selections and replace edits</button>
+      <p class="muted">Paste the prompt into a new chat with project access. To continue a chat, open its link or copy its CLI command from Branch details.</p>
+    </div>
+    <footer class="dialog-foot">
+      <span id="copy-status" role="status"></span>
+      <button type="button" data-close>Close</button><button class="primary" id="copy-prompt" type="button">Copy prompt</button>
+    </footer>
+  </dialog>
+
+  <dialog id="history-dialog" aria-labelledby="history-heading">
+    <header class="dialog-head">
+      <div><h2 id="history-heading">Map history</h2><p>Node changes saved through Project Tree</p></div>
+      <button type="button" data-close class="icon-button" aria-label="Close">×</button>
+    </header>
+    <div class="dialog-body" id="history-list"></div>
+  </dialog>
+</body>
+</html>
