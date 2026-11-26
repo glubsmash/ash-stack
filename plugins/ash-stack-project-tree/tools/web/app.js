@@ -331,10 +331,23 @@ $("#tidy").onclick = () => {
   }, () => canvas.fit());
 };
 $("#undo").onclick = () => save({ action: "undo-tidy" }, () => canvas.fit());
-$("#toggle-details").onclick = event => {
-  const open = $("#workspace").classList.toggle("show-details");
-  event.currentTarget.setAttribute("aria-expanded", open);
+const details = $("#details");
+const detailsToggle = $("#toggle-details");
+const compactDetails = window.matchMedia("(max-width: 780px)");
+let detailsOpen;
+
+function syncDetails() {
+  const open = detailsOpen ?? !compactDetails.matches;
+  details.hidden = !open;
+  detailsToggle.setAttribute("aria-expanded", open);
+}
+
+detailsToggle.onclick = () => {
+  detailsOpen = details.hidden;
+  syncDetails();
 };
+compactDetails.addEventListener("change", syncDetails);
+syncDetails();
 document.querySelectorAll("[data-close]").forEach(button => {
   button.onclick = () => button.closest("dialog").close();
 });

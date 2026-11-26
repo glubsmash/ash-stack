@@ -227,7 +227,11 @@ h1 { font-size: 1.16rem; line-height: 1.2; letter-spacing: -0.035em; overflow-wr
 .board-tools { position: absolute; left: 13px; bottom: 13px; z-index: 3; padding: 4px; }
 .board-tools button { padding-inline: 0.5rem; }
 #zoom-level { min-width: 3.1ch; text-align: center; color: var(--muted); font-size: 0.75rem; }
-#toggle-details { display: none; }
+#toggle-details[aria-expanded="true"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--active-line);
+}
 .notice {
   position: absolute;
   bottom: 66px;
@@ -302,13 +306,11 @@ fieldset legend { font-size: 0.84rem; font-weight: 600; }
 @media (max-width: 780px) {
   .topbar { padding: 0.68rem 0.75rem; }
   #details {
-    display: none;
     top: auto;
     bottom: 57px;
     right: 10px;
     width: min(310px, calc(100% - 20px));
     max-height: min(47%, 420px);
   }
-  .show-details #details, #toggle-details { display: block; }
   .board-tools { left: 8px; bottom: 8px; max-width: calc(100% - 16px); }
 }
