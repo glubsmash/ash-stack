@@ -34,7 +34,7 @@ const form = $("#node-form");
 const find = id => state.map.nodes.find(node => node.id === id);
 const root = () => state.map.nodes.find(node => node.parent === null);
 const pathText = node => pathTo(state.map, node).map(entry => entry.title).join(" › ");
-const canvas = new Canvas($("#board"), (id, position) => save({ action: "move", id, position }));
+const canvas = new Canvas($("#board"), $("#details"), (id, position) => save({ action: "move", id, position }));
 
 function notice(message, error = false) {
   clearTimeout(noticeTimer);

@@ -97,13 +97,11 @@ h1 { font-size: 1.16rem; line-height: 1.2; letter-spacing: -0.035em; overflow-wr
 
 .workspace {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 305px;
   min-height: 0;
   background-image: radial-gradient(var(--dot) 0.9px, transparent 0.9px);
   background-size: 22px 22px;
 }
-.board { position: relative; overflow: hidden; cursor: grab; touch-action: none; }
+.board { position: absolute; inset: 0; overflow: hidden; cursor: grab; touch-action: none; }
 .board.dragging, .board.dragging .node-head { cursor: grabbing; }
 .world, .edges, .cards { position: absolute; inset: 0 auto auto 0; }
 .world { transform-origin: 0 0; }
@@ -204,11 +202,13 @@ h1 { font-size: 1.16rem; line-height: 1.2; letter-spacing: -0.035em; overflow-wr
 
 .panel { border: 1px solid var(--border); border-radius: 13px; background: var(--surface); box-shadow: var(--shadow); }
 #details {
-  align-self: start;
-  min-width: 0;
+  position: absolute;
+  z-index: 3;
+  top: 16px;
+  right: 16px;
+  width: 289px;
   max-height: calc(100% - 32px);
   overflow: auto;
-  margin: 16px 16px 16px 0;
   padding: 1.12rem;
   overflow-wrap: anywhere;
 }
@@ -301,16 +301,13 @@ fieldset legend { font-size: 0.84rem; font-weight: 600; }
 
 @media (max-width: 780px) {
   .topbar { padding: 0.68rem 0.75rem; }
-  .workspace { grid-template-columns: 1fr; }
   #details {
     display: none;
-    position: absolute;
-    z-index: 3;
+    top: auto;
     bottom: 57px;
     right: 10px;
     width: min(310px, calc(100% - 20px));
     max-height: min(47%, 420px);
-    margin: 0;
   }
   .show-details #details, #toggle-details { display: block; }
   .board-tools { left: 8px; bottom: 8px; max-width: calc(100% - 16px); }

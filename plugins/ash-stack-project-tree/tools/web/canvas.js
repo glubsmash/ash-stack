@@ -84,8 +84,9 @@ export class Canvas {
   scale = 1;
   drag = null;
 
-  constructor(board, move) {
+  constructor(board, details, move) {
     this.board = board;
+    this.details = details;
     this.world = board.querySelector(".world");
     this.edges = board.querySelector(".edges");
     this.container = board.querySelector(".cards");
@@ -192,8 +193,16 @@ export class Canvas {
     const right = Math.max(...bounds.map(item => item.right));
     const top = Math.min(...bounds.map(item => item.top));
     const bottom = Math.max(...bounds.map(item => item.bottom));
-    const width = this.board.clientWidth;
-    const height = this.board.clientHeight;
+    const board = this.board.getBoundingClientRect();
+    const panel = this.details.getBoundingClientRect();
+    let { width, height } = board;
+    if (panel.width && panel.height) {
+      // Frame cards in the larger clear region beside or above the floating panel.
+      const beside = panel.left - board.left;
+      const above = panel.top - board.top;
+      if (beside * height >= above * width) width = beside;
+      else height = above;
+    }
     this.scale = Math.max(0.01, Math.min(maximum, (width - 32) / (right - left), (height - 40) / (bottom - top)));
     this.pan = {
       x: width / 2 - (left + right) * this.scale / 2,
