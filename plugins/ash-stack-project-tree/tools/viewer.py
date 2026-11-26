@@ -2,7 +2,7 @@
 
 import json
 import webbrowser
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from tree import MAP_PATH, STATUSES, TYPES, Conflict, change, read
@@ -89,7 +89,7 @@ class Viewer(BaseHTTPRequestHandler):
 
 def run(path, port, open_browser):
     read(path)
-    with HTTPServer(("127.0.0.1", port), Viewer) as server:
+    with ThreadingHTTPServer(("127.0.0.1", port), Viewer) as server:
         server.map_path = path
         url = f"http://127.0.0.1:{server.server_port}/"
         print(f"Project Tree: {url}", flush=True)
