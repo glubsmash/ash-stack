@@ -8,40 +8,42 @@
   <script type="module" src="/app.js"></script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="identity">
-      <span class="brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 12h3c3 0 2-6 5-6h2M10 12c3 0 2 6 5 6h2"/><circle cx="5" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/></svg></span>
-      <div><span class="product">Project Tree</span><h1 id="project-name">Loading map…</h1></div>
-    </div>
-    <nav class="map-actions" aria-label="Map controls">
-      <div class="views" role="group" aria-label="Map view">
-        <button type="button" id="current" aria-pressed="true">Current</button>
-        <button type="button" id="all" aria-pressed="false">All branches</button>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="identity">
+        <span class="brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 12h3c3 0 2-6 5-6h2M10 12c3 0 2 6 5 6h2"/><circle cx="5" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/></svg></span>
+        <div><span class="product">Project Tree</span><h1 id="project-name">Loading map…</h1></div>
       </div>
-      <button type="button" id="history">History</button>
-      <button type="button" id="reload">Reload</button>
-      <label class="appearance"><span class="sr-only">Appearance</span>
-        <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
-      </label>
-    </nav>
-  </header>
-  <main class="workspace" id="workspace">
-    <div id="board" class="board" aria-label="Project tree canvas">
-      <div class="world"><svg class="edges" aria-hidden="true"></svg><div class="cards"></div></div>
-    </div>
-    <aside id="details" class="panel" aria-label="Branch details"></aside>
-    <div class="board-tools panel" role="group" aria-label="Canvas controls">
-      <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
-      <output id="zoom-level">100%</output>
-      <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-      <button type="button" id="fit">Fit</button>
-      <button type="button" id="focus">Focus</button>
-      <button type="button" id="tidy">Tidy</button>
-      <button type="button" id="undo" disabled>Undo tidy</button>
-      <button type="button" id="toggle-details" aria-controls="details" aria-expanded="false">Details</button>
-    </div>
-    <p class="notice panel" id="notice" role="status" hidden></p>
-  </main>
+      <nav class="map-actions" aria-label="Map controls">
+        <div class="views" role="group" aria-label="Map view">
+          <button type="button" id="current" aria-pressed="true">Current</button>
+          <button type="button" id="all" aria-pressed="false">All branches</button>
+        </div>
+        <button type="button" id="history">History</button>
+        <button type="button" id="reload">Reload</button>
+        <label class="appearance"><span class="sr-only">Appearance</span>
+          <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+        </label>
+      </nav>
+    </header>
+    <main class="workspace" id="workspace">
+      <div id="board" class="board" aria-label="Project tree canvas">
+        <div class="world"><svg class="edges" aria-hidden="true"></svg><div class="cards"></div></div>
+      </div>
+      <aside id="details" class="panel" aria-label="Branch details"></aside>
+      <div class="board-tools panel" role="group" aria-label="Canvas controls">
+        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+        <output id="zoom-level">100%</output>
+        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="fit">Fit</button>
+        <button type="button" id="focus">Focus</button>
+        <button type="button" id="tidy">Tidy</button>
+        <button type="button" id="undo" disabled>Undo tidy</button>
+        <button type="button" id="toggle-details" aria-controls="details" aria-expanded="false">Details</button>
+      </div>
+      <p class="notice panel" id="notice" role="status" hidden></p>
+    </main>
+  </div>
 
   <dialog id="node-editor" aria-labelledby="node-heading">
     <form id="node-form">

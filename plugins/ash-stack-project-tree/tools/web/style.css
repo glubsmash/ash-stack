@@ -25,13 +25,16 @@
 
 body {
   margin: 0;
-  height: 100vh;
-  height: 100dvh;
   overflow: hidden;
-  display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
   color: var(--ink);
   background: var(--base);
+}
+
+.app-shell {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
 }
 
 button, select, input, textarea { font: inherit; color: inherit; }
