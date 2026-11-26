@@ -189,6 +189,7 @@ async function save(command, after, errorTarget) {
 }
 
 function editNode(add = false) {
+  if (busy) return;
   const previous = find(selected);
   editing = { id: previous.id, action: add ? "add" : "edit" };
   const node = add ? { title: "", type: "Idea", status: "Open", summary: "", detail: "", links: [] } : previous;
