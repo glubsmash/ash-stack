@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "protectedBranches": ["main", "release"],
+  "defaultCategory": "feature",
+  "categories": {
+    "docs-config": {
+      "description": "Docs, comments and non-runtime config.",
+      "paths": ["docs/**", "*.md", ".github/ISSUE_TEMPLATE/**"],
+      "spec": false,
+      "signoff": false,
+      "steps": [
+        {"skill": "ashlop", "why": "Checks that the text says one clear thing."}
+      ]
+    },
+    "bug-fix": {
+      "description": "Restore behavior that used to work or was specified.",
+      "paths": ["src/**"],
+      "spec": true,
+      "signoff": false,
+      "steps": [
+        {"recipe": "scoped-change", "why": "Keeps the fix small and proves nothing else changed."}
+      ]
+    },
+    "feature": {
+      "description": "New behavior a user or player can see.",
+      "paths": ["src/**"],
+      "spec": true,
+      "signoff": false,
+      "steps": [
+        {"skill": "in-my-words", "why": "Shows the agent's reading of the task before any code."},
+        {"recipe": "scoped-change", "why": "Keeps the change inside the spec."},
+        {"skill": "journey-verifier", "why": "Checks the feature the way a user meets it."}
+      ]
+    },
+    "game-mechanic": {
+      "description": "Rules, state or feel of gameplay.",
+      "paths": ["Assets/Scripts/Gameplay/**"],
+      "spec": true,
+      "signoff": true,
+      "steps": [
+        {"recipe": "domain-design", "why": "Turns the design into rules before code."},
+        {"recipe": "games-verify", "why": "Proves the mechanic follows those rules."}
+      ]
+    },
+    "dependency-infra": {
+      "description": "Packages, build, CI and deployment.",
+      "paths": ["package.json", "Packages/**", ".github/workflows/**", "ProjectSettings/**"],
+      "spec": true,
+      "signoff": true,
+      "steps": [
+        {"skill": "impact-mapper", "why": "Finds what else this change could break."}
+      ]
+    }
+  }
+}

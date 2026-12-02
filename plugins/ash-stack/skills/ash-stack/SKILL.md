@@ -9,6 +9,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 
 | Situation | Skill |
 |---|---|
+| Work that will end in a PR, in a repo with a Gatekeeper policy | [Gatekeeper](../gatekeeper/SKILL.md) |
 | Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
 | Task is unclear, large or easy to misread | [In My Words](../in-my-words/SKILL.md) |
 | An agent mistake, recurring error, or correction needs recording | [Oops Log](../oops-log/SKILL.md) |
@@ -43,5 +44,5 @@ Match the situation to one skill, read it, and follow it within the user's scope
 - Illustrate explains. Picture It makes the image. Mum Mode sets the audience.
 - Mum Mode and Illustrate explain. Teach Back teaches and tests until the user masters it.
 - Journey Verifier checks the flow. Clip Proof shows it.
-- This router picks one skill. Recipe Book runs a saved path through several.
+- This router picks one skill. Recipe Book runs a saved path through several. Gatekeeper picks the path from the project's policy.
 - Ashlop cleans text. What Am I Saying sharpens the idea.
