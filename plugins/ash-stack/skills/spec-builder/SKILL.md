@@ -10,7 +10,7 @@ metadata:
 The spec is the issue. Keep all state there, not in the chat. Use the [template](template.md) and the [visual types](visuals.md).
 
 1. **Find the issue.** Use the issue the work starts from. Move a plain request, unchanged, into "Original request". [Migrate](template.md#migrate-an-existing-spec) an existing spec. With no issue, create one after Destination, when the person approves.
-2. **Destination.** Use [In My Words](../in-my-words/SKILL.md) for the problem and outcome. The person settles it.
+2. **Destination.** Use [In My Words](../in-my-words/SKILL.md) for the problem, outcome and solution. The person settles it.
 3. **Roles.** Propose each role from the policy's `roles` or the [defaults](template.md#default-roles), with how the change touches it. The person settles it. A role with no stories gets `none: <reason>`.
 4. **Stories.** Write stories for each role with its prefix, such as `P3`. Scale the count to the complexity and to how easily an assumption changes direction.
 5. **Decisions.** Draft implementation, testing and dependency decisions with [Impact Mapper](../impact-mapper/SKILL.md). For gameplay, use the Domain Design recipe.

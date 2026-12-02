@@ -1,6 +1,6 @@
 {
   "name": "ash-stack",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "description": "Cross-domain skills for shaping work, evidence, intent, and clear writing.",
   "skills": "./skills/",
   "hooks": "./hooks/codex-hooks.json"
