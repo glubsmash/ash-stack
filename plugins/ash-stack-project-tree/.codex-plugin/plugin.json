@@ -1,6 +1,0 @@
-{
-  "name": "ash-stack-project-tree",
-  "version": "1.0.0",
-  "description": "Optional browser project maps and branch handoffs for ash-stack.",
-  "skills": "./skills/"
-}
