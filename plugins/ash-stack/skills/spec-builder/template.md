@@ -4,7 +4,37 @@ Use these sections in this order. Write `n/a` in a section that does not apply; 
 
 ## Default roles
 
-Player or user, maintainer, contributor, designer, reviewer, content author, animator, level designer. A `roles` list in `.gatekeeper/policy.json` replaces these.
+Each role has a fixed story prefix. A `roles` map in `.gatekeeper/policy.json` replaces these. A new role gets letters that no other role uses.
+
+| Role | Prefix |
+|---|---|
+| Player or user | P |
+| Maintainer | M |
+| Contributor | C |
+| Designer | D |
+| Reviewer | R |
+| Content author | CA |
+| Animator | A |
+| Level designer | L |
+
+## No check
+
+A story with no acceptance check gets one of these lines in Acceptance:
+
+- `P4: no check: review`: a constraint that a reviewer confirms in the diff or the test stage.
+- `D3: no check: playtest`: a tuning or feel judgment made in play.
+- `M5: no check: <reason>`: any other reason, written out.
+
+## Migrate an existing spec
+
+When the issue is already a spec, such as a `to-spec` spec:
+
+1. Keep each section that matches this template in place. Rename a heading only to match this template.
+2. Keep every story. Group the stories by role and renumber them with prefixes. Add a line that maps old numbers to new IDs, such as `P1–P25 were 1–25`.
+3. Add each missing section. Fill Roles first, then the new stories.
+4. Move a verification record into Results. Keep other sections this template lacks after Further Notes.
+5. Do not use Original request for a migrated spec.
+6. Tick a stage only when the person confirms that its section is complete.
 
 ## Issue body
 
@@ -48,10 +78,10 @@ What evidence will show the outcome, and what it will not cover.
 
 ## Acceptance
 1. <A check a person can verify.> (P1, M1)
-- P4: no check: <reason>
+- P4: no check: review
 
 ## Journey checks
-The complete journeys to verify, each with the stories it covers.
+Each complete journey to run, with the acceptance check numbers it covers. Keep run details in Testing Decisions.
 
 ## Out of Scope
 Work ruled out of this spec, with a reason.
@@ -63,6 +93,9 @@ Every visual in spec order, grouped by type, with a link to its section.
 
 ## Decision sub-issues
 - [<title>](link): <one-line answer, once resolved>
+
+## Results
+Written after implementation: verification records and links. Spec Builder does not fill this section, and it does not affect readiness.
 
 <details><summary>Original request</summary>
 

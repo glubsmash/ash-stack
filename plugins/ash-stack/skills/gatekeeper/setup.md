@@ -9,7 +9,7 @@ Use this when the project owner asks to create or change the Gatekeeper policy. 
    - the steps, as skills or recipes, each with a one-line `why`
    - `"spec": true` if an agent PR needs a spec issue
    - `"signoff": true` if the owner must approve the PR
-4. **Set the defaults.** Ask for `defaultCategory` (recommend the strictest common category) and `protectedBranches`. Ask for the team's `roles` for specs. Offer the [Spec Builder defaults](../spec-builder/template.md#default-roles).
+4. **Set the defaults.** Ask for `defaultCategory` (recommend the strictest common category) and `protectedBranches`. Ask for the team's `roles` for specs, each with a unique story prefix. Offer the [Spec Builder defaults](../spec-builder/template.md#default-roles).
 5. **Show the result.** Show the full policy and a diff of any change. Write it only when the owner approves.
 6. **Update AGENTS.md.** Add or replace only the block between `<!-- gatekeeper:start -->` and `<!-- gatekeeper:end -->`:
 
