@@ -36,7 +36,7 @@ The check runs on PRs into a `protectedBranches` branch. On other branches, it r
 | Steps | A policy step is missing, or an unchecked step has no `skip:` reason. |
 | Paths | A changed file matches none of the category's `paths`. The owner can approve the mismatch. |
 | Agent | `Agent` is missing, or it says `no` and a commit has an AI co-author trailer or a bot author. |
-| Spec | The PR needs a spec and `Spec` is missing, the issue does not exist, or it has no `## Acceptance` section. |
+| Spec | The PR needs a spec and `Spec` is missing, the issue does not exist, or the spec is not ready: a stage is unticked or a decision sub-issue is open. |
 | Spec match | The PR needs a spec and `spec-match` is missing or unchecked. |
 | Sign-off | The category has `"signoff": true` and the owner has not approved the PR. |
 | Merge danger | `one-way` with `wide` and the owner has not approved the PR. |
