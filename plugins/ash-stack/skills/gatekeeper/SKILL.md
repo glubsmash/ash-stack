@@ -9,7 +9,7 @@ Gatekeeper walks a person through the workflow the project owner set for each ki
 
 1. **Start only for a PR.** Start when the person says they will change the repo.
 2. **Propose a category.** Match the task and the files it will touch to the policy's `paths`. Give one line of reason. The person confirms or picks another. Use `defaultCategory` when no category fits.
-3. **Check the spec.** If an agent will write the PR and the category has `"spec": true`, find the GitHub issue that holds the spec. If none exists, stop and offer the [Spec Issue](../recipe-book/recipes/spec-issue.md) recipe. Add `spec-match` as the last step.
+3. **Check the spec.** If an agent will write the PR and the category has `"spec": true`, find the GitHub issue that holds the spec. If none exists or it is not ready, stop and offer [Spec Builder](../spec-builder/SKILL.md). Add `spec-match` as the last step.
 4. **Run the steps in order.** A step names a skill or a [recipe](../recipe-book/SKILL.md). The first time a person meets a step, say its `why` in one line. Record seen steps in `.ash/gatekeeper-seen.txt`. Do not commit it.
 5. **Watch for drift.** When the work leaves the category's `paths` or purpose, say so. Recommend a new category. Carry over finished steps that the new category also requires.
 6. **Record extras.** A skill the person asks for, or one AGENTS.md suggests, is an extra. Extras are never required.

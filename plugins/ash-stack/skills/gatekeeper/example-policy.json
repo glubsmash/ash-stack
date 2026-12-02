@@ -2,6 +2,7 @@
   "version": 1,
   "protectedBranches": ["main", "release"],
   "defaultCategory": "feature",
+  "roles": ["player", "maintainer", "contributor", "designer", "reviewer", "content author", "animator", "level designer"],
   "categories": {
     "docs-config": {
       "description": "Docs, comments and non-runtime config.",
