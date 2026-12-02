@@ -1,13 +1,11 @@
 ---
 name: ash-stack
-description: Choose an Ash Stack skill when requested, when the workflow is unclear, or for project orientation, handoffs, and issue or PR delivery. Offer Project Tree use for projects with a map. Route game work to ash-stack-games.
+description: Choose an ash-stack skill when the user asks to route a task through ash-stack, wants help picking a workflow, or the situation is unclear. Also routes game work to the ash-stack-games plugin.
 ---
 
 # Ash Stack
 
 Match the situation to one skill, read it, and follow it within the user's scope. Use more than one only if each adds value. If several fit, start with the one that settles the biggest unknown. Do simple work directly.
-
-**Project Tree.** At the start of project orientation, a handoff, or work that will produce or close an issue, PR, or other lasting project outcome, check for `.ash-stack/project-tree.json` at the project root or the map path named in the handoff. When a map exists, invoke `ash-stack-project-tree:project-tree` to offer its use alongside the selected workflow. Apply a choice the user has already given for this task. If the skill is unavailable, explain that and offer to read the map for context.
 
 | Situation | Skill |
 |---|---|
