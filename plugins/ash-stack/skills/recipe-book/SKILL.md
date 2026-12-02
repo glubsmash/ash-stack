@@ -1,6 +1,6 @@
 ---
 name: recipe-book
-description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task."
+description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, a spec issue, pre-merge review, scoped change, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task."
 ---
 
 # Recipe Book
@@ -25,6 +25,7 @@ Return the requested result, the meaningful open questions, and any material lim
 - **Decision Batch.** Several decisions for the user, or "I can't answer a list of questions". `recipes/decision-batch.md`
 - **Explain.** A plain-language explanation of a PR, issue or result; "I don't understand". `recipes/explain.md`
 - **Handoff.** Move work to a new lead or chat. `recipes/handoff.md`
+- **Spec Issue.** Write a spec issue with acceptance checks before a PR. `recipes/spec-issue.md`
 - **Issue for Next Worker.** An issue or comment with full context and tags. `recipes/issue-for-next-worker.md`
 - **Design Refinement.** The user trims, renames or reorders a proposed structure. `recipes/design-refinement.md`
 - **Domain Design.** Define a gameplay feature, develop its spec, or prepare an implementation issue that needs a connected gameplay model. Needs `ash-stack-games`. `recipes/domain-design.md`
