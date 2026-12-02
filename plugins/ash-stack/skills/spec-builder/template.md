@@ -29,12 +29,13 @@ A story with no acceptance check gets one of these lines in Acceptance:
 
 When the issue is already a spec, such as a `to-spec` spec:
 
-1. Keep each section that matches this template in place. Rename a heading only to match this template.
+1. Keep each section that matches this template in place. Rename a heading only to match this template, such as Problem Statement to Problem.
 2. Keep every story. Group the stories by role and renumber them with prefixes. Add a line that maps old numbers to new IDs, such as `P1–P25 were 1–25`.
-3. Add each missing section. Fill Roles first, then the new stories.
+3. Add each missing section. Fill Roles first, then the new stories. In a kept Problem or Outcome, add a line for each new role that the change affects.
 4. Move a verification record into Results. Keep other sections this template lacks after Further Notes.
-5. Do not use Original request for a migrated spec.
-6. Tick a stage only when the person confirms that its section is complete.
+5. List lines in other sections that report work done, such as status lines or commit links. Move them into Results only when the person agrees.
+6. Do not use Original request for a migrated spec.
+7. Tick a stage only when the person confirms that its section is complete.
 
 ## Issue body
 
@@ -53,6 +54,9 @@ The problem, for each role it affects.
 
 ## Outcome
 What is true when this is done, for each role it affects.
+
+## Solution
+How the change works, as the people affected see it. Write `n/a` when the stories say enough.
 
 ## Roles
 - **Player:** how the change touches this role.
