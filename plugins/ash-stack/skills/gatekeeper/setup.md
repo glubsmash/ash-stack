@@ -21,7 +21,7 @@ Use this when the project owner asks to create or change the Gatekeeper policy. 
    <!-- gatekeeper:end -->
    ```
 
-   If CLAUDE.md exists and lacks `@AGENTS.md`, add that line.
+   If CLAUDE.md exists and lacks `@AGENTS.md`, add that line. If AGENTS.md lacks a Verification environments block, propose one in the [Spec Builder format](../spec-builder/template.md#verification-environments).
 7. **Protect the policy.** Recommend a CODEOWNERS line for `.gatekeeper/` that names the owner. Add it only when the owner approves.
 
 Installing the CI check is out of scope for now. See [check rules](check.md).

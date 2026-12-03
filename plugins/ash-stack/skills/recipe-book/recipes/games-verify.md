@@ -4,7 +4,7 @@
 1. `derive-rules`: the state machines and the rules the mechanic must always keep.
 2. `test-scenario`: scenarios and failure conditions drawn from those rules.
 3. `journey-verifier` (from `ash-stack`): the scenarios where timing, choices or competing activity change the outcome.
-4. `test-environment`: the setup each scenario runs in, built and checked.
+4. `test-environment`: the setup each scenario runs in, from the spec's verification environment, built and checked.
 5. `human-mode` (from `ash-stack`): observe what happens when the result lacks context. Skip it when existing evidence answers the question.
 6. `apply-rules`: the code checked against the rules, with any breaking sequence replayed.
 7. `test-lock`: one to three scenarios kept. Skip it until the feature is done.

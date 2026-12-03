@@ -5,7 +5,15 @@ description: Build the specific test setup a game scenario needs, such as a scen
 
 # Test Environment
 
-Use this to build the setup a scenario runs in. [Test Scenario](../test-scenario/SKILL.md) says what the setup must contain.
+Use this to build the setup a scenario runs in. [Test Scenario](../test-scenario/SKILL.md) says what the setup must contain. When a spec names a verification environment, build that one. Do not assume the main game scene exists or stays stable.
+
+| Kind (Spec Builder) | In a game |
+|---|---|
+| No runtime | edit-mode tests, graph or data inspection |
+| Isolated harness | a blank map or stage with only the actors the check needs |
+| Dedicated fixture | a kept feature stage for one area |
+| Full environment | the main game scene |
+| Release build | a player build on its target platform |
 
 1. **List what the scenario needs.** Write the actors, objects, layout, starting values and conditions. Include only what the scenario needs.
 2. **Build it from an empty state.** The setup must reach a usable state from nothing, with no leftover data. "Ready" means a scenario can run, not that a process answers.

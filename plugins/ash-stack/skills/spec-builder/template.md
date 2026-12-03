@@ -25,6 +25,28 @@ A story with no acceptance check gets one of these lines in Acceptance:
 - `D3: no check: playtest`: a tuning or feel judgment made in play.
 - `M5: no check: <reason>`: any other reason, written out.
 
+## Verification environments
+
+Choose the smallest environment that can prove each check. A spec can use several.
+
+| Kind | Meaning | Example |
+|---|---|---|
+| No runtime | Checked without running the product | unit tests, static checks, inspection |
+| Isolated harness | Only the parts the check needs, built from empty | a component test with stubs |
+| Dedicated fixture | A kept setup for one area | a seeded test database |
+| Full environment | The whole integrated product | staging |
+| Release build | The shipped product on its target | a production build on a device |
+
+Read the project's environments from this block in AGENTS.md. When it is missing, propose one from the repo. Add it only when the person approves.
+
+```markdown
+## Verification environments
+| Name | Kind | How to run | Cannot prove |
+|---|---|---|---|
+```
+
+When a chosen environment does not exist yet, building it is the first slice. Give it stories for a contributor and a reviewer.
+
 ## Migrate an existing spec
 
 When the issue is already a spec, such as a `to-spec` spec:
@@ -32,7 +54,7 @@ When the issue is already a spec, such as a `to-spec` spec:
 1. Keep each section that matches this template in place. Rename a heading only to match this template, such as Problem Statement to Problem.
 2. Keep every story. Group the stories by role and renumber them with prefixes. Add a line that maps old numbers to new IDs, such as `P1–P25 were 1–25`.
 3. Add each missing section. Fill Roles first, then the new stories. In a kept Problem or Outcome, add a line for each new role that the section affects. Give each other new role `none: <reason>`.
-4. Move a verification record into Results. Keep other sections this template lacks after Further Notes.
+4. Move a test-stage or environment choice from Testing Decisions into Verification environment. Move a verification record into Results. Keep other sections this template lacks after Further Notes.
 5. List lines in other sections that report work done, such as status lines or commit links. Ask the person about them in the session. Move them into Results only when the person agrees. With no answer, leave them in place.
 6. Do not use Original request for a migrated spec.
 7. Tick a stage only when the person confirms that its section is complete.
@@ -74,6 +96,11 @@ Modules, interfaces, contracts, data shapes, and the decisions behind them. Add 
 ## Testing Decisions
 What a good test checks (behavior, not internals), the test seam, and prior tests to follow. Prefer an existing seam, and the highest one.
 
+## Verification environment
+| Name | Kind | Contents | Cannot prove | Built by | Kept |
+|---|---|---|---|---|---|
+| <environment> | Isolated harness | <only what the checks need> | <what needs a wider check> | <role, or exists> | yes or no |
+
 ## Dependency rationale
 Why this work depends on, or blocks, other work.
 
@@ -81,11 +108,11 @@ Why this work depends on, or blocks, other work.
 What evidence will show the outcome, and what it will not cover.
 
 ## Acceptance
-1. <A check a person can verify.> (P1, M1)
+1. <A check a person can verify.> (P1, M1) · <environment>
 - P4: no check: review
 
 ## Journey checks
-Each complete journey to run, with the acceptance check numbers it covers. Keep run details in Testing Decisions.
+Each complete journey to run, with its environment and the acceptance check numbers it covers. Keep run details in Testing Decisions.
 
 ## Out of Scope
 Work ruled out of this spec, with a reason.
