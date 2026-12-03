@@ -16,6 +16,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | A new feature needs tests, and how it fails | [Test Scenario](../test-scenario/SKILL.md) |
 | A finished feature has too many tests | [Test Lock](../test-lock/SKILL.md) |
 | A scenario needs a scene or setup | [Test Environment](../test-environment/SKILL.md) |
+| An agent will change an Animator, graph, Timeline, prefab, scene or ScriptableObject | [Asset Touch](../asset-touch/SKILL.md) |
 
 **Feature and spec design.** To define a gameplay feature, develop its spec, or prepare an implementation issue, check Domain Design in Recipe Book (in `ash-stack`). Use it when the task needs a connected model; handle a simple, already-defined change directly.
 

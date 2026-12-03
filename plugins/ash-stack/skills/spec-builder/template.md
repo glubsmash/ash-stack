@@ -69,7 +69,7 @@ How the change works, as the people affected see it. Write `n/a` when the storie
 - **M1.** As a maintainer, I want <capability>, so that <benefit>.
 
 ## Implementation Decisions
-Modules, interfaces, contracts, data shapes, and the decisions behind them.
+Modules, interfaces, contracts, data shapes, and the decisions behind them. Add the touch plan table when the change touches existing systems or authored assets.
 
 ## Testing Decisions
 What a good test checks (behavior, not internals), the test seam, and prior tests to follow. Prefer an existing seam, and the highest one.
