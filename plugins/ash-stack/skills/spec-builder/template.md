@@ -42,11 +42,11 @@ When the issue is already a spec, such as a `to-spec` spec:
 ```markdown
 ## Stages
 - [ ] Destination
+- [ ] Visuals
 - [ ] Roles
 - [ ] Stories
 - [ ] Decisions
 - [ ] Acceptance
-- [ ] Visuals
 - [ ] Review
 
 ## Problem
@@ -91,7 +91,7 @@ Each complete journey to run, with the acceptance check numbers it covers. Keep 
 Work ruled out of this spec, with a reason.
 
 ## Visuals
-Every visual in spec order, grouped by type, with a link to its section.
+The Previs board link, the key images and the decisions they support. Or `skip: <reason>`.
 
 ## Further Notes
 

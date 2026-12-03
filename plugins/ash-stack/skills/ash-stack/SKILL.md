@@ -11,6 +11,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 |---|---|
 | Work that will end in a PR, in a repo with a Gatekeeper policy | [Gatekeeper](../gatekeeper/SKILL.md) |
 | Work needs a spec, or a spec issue needs building out | [Spec Builder](../spec-builder/SKILL.md) |
+| A feature needs picturing before the spec: its look, journey, states or tools | [Previs](../previs/SKILL.md) |
 | Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
 | Task is unclear, large or easy to misread | [In My Words](../in-my-words/SKILL.md) |
 | An agent mistake, recurring error, or correction needs recording | [Oops Log](../oops-log/SKILL.md) |
@@ -45,6 +46,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 - Impact Mapper traces effects of a change. Gap Finder checks what was meant.
 - Touch Plan says how the change is made. Impact Mapper says what it affects.
 - Illustrate explains. Picture It makes the image. Mum Mode sets the audience.
+- Previs plans a pack of visuals for a feature and gets the owner's review. Illustrate, Picture It and Clip Proof each make one visual.
 - Mum Mode and Illustrate explain. Teach Back teaches and tests until the user masters it.
 - Journey Verifier checks the flow. Clip Proof shows it.
 - This router picks one skill. Recipe Book runs a saved path through several. Gatekeeper picks the path from the project's policy.

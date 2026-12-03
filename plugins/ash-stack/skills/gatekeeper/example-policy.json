@@ -40,6 +40,7 @@
       "spec": true,
       "signoff": true,
       "steps": [
+        {"skill": "previs", "why": "Shows the feature in pictures before anyone builds it."},
         {"recipe": "domain-design", "why": "Turns the design into rules before code."},
         {"skill": "touch-plan", "why": "Shows how the agent will change authored assets before it does."},
         {"recipe": "games-verify", "why": "Proves the mechanic follows those rules."}
