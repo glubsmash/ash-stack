@@ -10,14 +10,15 @@ Use the first method that this agent can make. The board records the method for 
 | Beats | Journey | [Beat Planner](../beat-planner/SKILL.md) as a timeline diagram | Beat Planner as a list | |
 | Diagram, state flow or flow chart | Structure | Mermaid | | |
 | Impact or touch map | Structure | [Impact Mapper](../impact-mapper/SKILL.md) or [Touch Plan](../touch-plan/SKILL.md) as Mermaid | A table | |
-| Wireframe or mockup | Tools and UI | A rough HTML page and a screenshot | The HTML page alone | A text wireframe |
+| Wireframe or mockup | Tools and UI | A rough HTML page on the board | A text wireframe on the board | |
 | Interactive prototype | Tools and UI | The `prototype` skill, when it is installed | A clickable HTML page | A wireframe for each state |
 | Clip | Any | [Clip Proof](../clip-proof/SKILL.md) | Still frames | A step list |
 
 ## Rules
 
-- Prefer Mermaid when it can show the point. It is editable and needs no upload.
+- Prefer Mermaid when it can show the point. It is editable and needs no upload. On the board, draw it as SVG and keep the Mermaid source beside it for the issue, because the board may not load scripts from the web.
+- Take a screenshot of an HTML visual only to attach it to the issue.
 - Label each generated image "illustrative, not final art".
-- Follow the style key for every image and panel after the Look layer.
+- Make a style key before any generated image or panel. Ask the owner for art references, such as a palette or a character sheet.
 - Make one visual for each role when roles see the same thing differently, such as an inspector for an artist and for a level designer.
 - Give each visual a heading with its type, the roles and the question it answers: `### Wireframe: Inspector (Artist): Q3`.

@@ -17,7 +17,7 @@ The spec is the issue. Keep all state there, not in the chat. Use the [template]
 6. **Acceptance.** Each check cites story IDs. Each story has a check or a [`no check`](template.md#no-check) line.
 7. **Review.** The person reads the whole spec and approves the publish.
 
-Draft from context, then interview the person to fill each gap. When Previs skips, offer one visual at a stage only when a question needs it.
+Draft from context, then interview the person to fill each gap. Treat each question in the Previs board's Raised list as a gap. When Previs skips, offer one visual at a stage only when a question needs it.
 
 **Before a session ends,** write each finished section and tick its stage. For a question that one session cannot settle, propose a decision sub-issue: research, prototype, grilling or task. Resolve one sub-issue per session. Record its answer on the spec, then close it.
 
