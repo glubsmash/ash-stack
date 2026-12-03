@@ -8,14 +8,18 @@ One HTML page, in this order:
 
 1. **Header.** The issue link, the depth, the date, and the agent that made it.
 2. **Visual brief.** Each question or assumption, numbered `Q1`, `Q2` and so on.
-3. **Style key.** The palette, how things are drawn, and notes on each character. Only when the Look layer ran.
+3. **Style key.** The palette, how things are drawn, and notes on each character. Include it when the Look layer ran or any visual will be generated.
 4. **One section for each layer that ran.** For each visual, show:
    - its heading, from the [fallbacks](fallbacks.md#rules) rules
    - the visual, or a pending slot
    - the method used: best, next or last
    - the review mark and the owner's note
+   - **Raised:** each question the visual exposed that the spec does not answer
 5. **Pending.** Each pending slot, with its ready prompt and the tool it needs.
-6. **Decisions.** Each `yes` visual, with the spec decision it supports.
+6. **Raised.** Every raised question, with its visual. Spec Builder takes each one as a gap or a decision sub-issue.
+7. **Decisions.** Each `yes` visual, with the spec decision it supports.
+
+Check that the board renders, with a screenshot when the agent can. Fix overlaps and missing parts before review.
 
 ## Pending slots
 
