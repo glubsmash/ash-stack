@@ -1,6 +1,6 @@
 ---
 name: recipe-book
-description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, a change to an authored asset, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task."
+description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, a change to an authored asset, seeing an idea before a spec, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task."
 ---
 
 # Recipe Book
@@ -23,6 +23,7 @@ Return the requested result, the meaningful open questions, and any material lim
 - **Pre-Merge Review.** An independent review before a merge, and merge only if it passes. `recipes/pre-merge-review.md`
 - **Scoped Change.** "Proceed, keep scope tight, preserve existing behavior." `recipes/scoped-change.md`
 - **Authored Change.** An agent changes something a person authors in a tool, such as an Animator or a graph. `recipes/authored-change.md`
+- **Idea Pitch.** See an idea as a pack of visuals before deciding it needs a spec. `recipes/idea-pitch.md`
 - **Decision Batch.** Several decisions for the user, or "I can't answer a list of questions". `recipes/decision-batch.md`
 - **Explain.** A plain-language explanation of a PR, issue or result; "I don't understand". `recipes/explain.md`
 - **Handoff.** Move work to a new lead or chat. `recipes/handoff.md`

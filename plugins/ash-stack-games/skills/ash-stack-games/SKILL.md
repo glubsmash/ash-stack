@@ -18,7 +18,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | A scenario needs a scene or setup | [Test Environment](../test-environment/SKILL.md) |
 | An agent will change an Animator, graph, Timeline, prefab, scene or ScriptableObject | [Asset Touch](../asset-touch/SKILL.md) |
 
-**Feature and spec design.** To define a gameplay feature, develop its spec, or prepare an implementation issue, check Domain Design in Recipe Book (in `ash-stack`). Use it when the task needs a connected model; handle a simple, already-defined change directly.
+**Feature and spec design.** To define a gameplay feature, develop its spec, or prepare an implementation issue, check Domain Design in Recipe Book (in `ash-stack`). To picture a feature first, use Previs (in `ash-stack`). Use it when the task needs a connected model; handle a simple, already-defined change directly.
 
 **Close calls**
 - Derive Rules writes the rules. Apply Rules checks code against them.
