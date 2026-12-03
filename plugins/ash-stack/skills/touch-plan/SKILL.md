@@ -10,12 +10,13 @@ description: Before any edit, state how the agent will change each existing syst
 1. **List the touch points.** Name each existing system, asset or file the change will touch.
 2. **Fill a row for each one.**
 
-| Touch point | Authored by | Method | Keeps or loses | How you see it | Undo |
-|---|---|---|---|---|---|
+| Touch point | Authored by | Method | Keeps or loses | How you see it | Check | Undo |
+|---|---|---|---|---|---|---|
 
    - **Method** is one of: project tooling, the tool's own API, a raw file edit, added alongside, controlled from code, or handed to a person.
    - **Keeps or loses** names what the method keeps or breaks, such as layout, references, tuned values or a readable diff.
    - **How you see it** is the view where the owner checks it, such as a screenshot of the graph.
+   - **Check** names the behavior that must hold in that view, compared before and after, such as "sparkle, then 0.5 s pause, then gauge".
 3. **Pick the method in this order.**
    - The project's own tooling for that asset. Look in AGENTS.md, the repo's editor scripts and its command-line tools.
    - The tool's own API or command line.

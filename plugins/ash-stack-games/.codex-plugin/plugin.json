@@ -1,6 +1,6 @@
 {
   "name": "ash-stack-games",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Game skills for formal rules and test scenarios.",
   "skills": "./skills/"
 }
