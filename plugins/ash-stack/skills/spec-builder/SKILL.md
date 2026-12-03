@@ -13,7 +13,7 @@ The spec is the issue. Keep all state there, not in the chat. Use the [template]
 2. **Destination.** Use [In My Words](../in-my-words/SKILL.md) for the problem, outcome and solution. The person settles it.
 3. **Roles.** Propose each role from the policy's `roles` or the [defaults](template.md#default-roles), with how the change touches it. The person settles it. A role with no stories gets `none: <reason>`.
 4. **Stories.** Write stories for each role with its prefix, such as `P3`. Scale the count to the complexity and to how easily an assumption changes direction.
-5. **Decisions.** Draft implementation, testing and dependency decisions with [Impact Mapper](../impact-mapper/SKILL.md). For gameplay, use the Domain Design recipe.
+5. **Decisions.** Draft implementation, testing and dependency decisions with [Touch Plan](../touch-plan/SKILL.md) and [Impact Mapper](../impact-mapper/SKILL.md). For gameplay, use the Domain Design recipe.
 6. **Acceptance.** Each check cites story IDs. Each story has a check or a [`no check`](template.md#no-check) line.
 7. **Review.** The person reads the whole spec and approves the publish.
 
