@@ -16,7 +16,7 @@ description: Before any edit, state how the agent will change each existing syst
    - **Method** is one of: project tooling, the tool's own API, a raw file edit, added alongside, controlled from code, or handed to a person.
    - **Keeps or loses** names what the method keeps or breaks, such as layout, references, tuned values or a readable diff.
    - **How you see it** is the view where the owner checks it, such as a screenshot of the graph.
-   - **Check** names the behavior that must hold in that view, compared before and after, such as "sparkle, then 0.5 s pause, then gauge".
+   - **Check** names the behavior that must hold in that view, compared before and after. First record what the view shows now. List what must stay the same, then what the spec adds, such as "keep: the 0.5 s pause right before the gauge; add: the white cue before the sparkle".
 3. **Pick the method in this order.**
    - The project's own tooling for that asset. Look in AGENTS.md, the repo's editor scripts and its command-line tools.
    - The tool's own API or command line.
