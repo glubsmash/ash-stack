@@ -5,9 +5,9 @@ description: At the end of a project or feature, keep only the one to three most
 
 # Test Lock
 
-Use this to turn many scenarios into a few permanent ones. [Test Scenario](../test-scenario/SKILL.md) makes the candidates. Be ruthless: fewer, stronger scenarios are the goal.
+Use this to turn many scenarios into a few permanent ones. [Test Scenario](../test-scenario/SKILL.md) makes the candidates. Be ruthless: fewer, stronger scenarios are the goal. If the project has a test policy, it wins. It decides which kinds of tests stay, who must approve a change to the kept set, and how old tests are retired.
 
-1. **Collect the candidates.** List every scenario for the feature and the failure condition each one covers.
+1. **Collect the candidates.** List the scenarios Test Scenario made for this feature, and the failure each one covers. Tests that existed before are not candidates unless the user says so.
 2. **Group by failure mode.** Scenarios that catch the same failure are duplicates. Keep the strongest one of each group.
 3. **Prove each one catches a break.** Break the feature on purpose. The scenario must fail. If it still passes, cull it.
 4. **Interrogate the survivors.** Use Interrogate (in the `ash-stack` plugin) on the claim "these scenarios represent the feature". Look for a real break that none of them catches. If one gets through, add or swap a scenario.
