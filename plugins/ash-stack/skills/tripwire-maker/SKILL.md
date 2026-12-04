@@ -11,6 +11,6 @@ description: Review corrections and recurring errors at issue, PR, sprint, or pr
 4. Implement only approved checks. Prove each rejects a reproduction of the mistake and accepts valid examples. Run the check against the intended project scope. Use Evidence Mapper to report the proof and its limits.
 5. Keep project-specific rules in the project. Propose a reusable mechanism for ash-stack only when it generalizes, has safe configuration and both failing and passing examples, and the user approves promotion. Projects opt in to a pinned mechanism version.
 
-Use [Correction workflow](../../tools/README.md) for the provided mechanism. For game ownership, use Domain Contract when useful. Apply Rules remains a review of rules, not an implementation tool. Use Test Lock when reducing completed game scenarios.
+Use [Correction workflow](../../tools/README.md) for the provided mechanism. If it is not installed, say so and work from the corrections in reports. For game ownership, use Domain Contract when useful. Apply Rules remains a review of rules, not an implementation tool. Use Test Lock when reducing completed game scenarios.
 
 Return candidates, decisions, checks and evidence, unresolved corrections, and any deferred promotion.

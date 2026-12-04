@@ -13,7 +13,7 @@ Use this to find clutter. It reports first and changes nothing. The scope is the
    - plans, handoff notes, scratch logs and reports left by agents
    - fixtures, sample data and test files nothing uses
    - instruction files (such as `AGENTS.md`) that no longer match the project
-   - review clips left in `.ash/clips/`
+   - review clips left in `.ash/clips/` or the project's evidence folder
 3. **Prove each candidate.** Keep a finding only with evidence: no references found, a contradiction with the current code, or a last-change date well before the code it describes. Name the proof. If you cannot prove it, mark it "unsure", not stale.
 4. **Argue for keeping it.** For each "delete" or "update" finding, use [Interrogate](../interrogate/SKILL.md) on the claim "this is stale". Look for a reason to keep: a reference, a test, a script that reads it, a link from another doc, a recent change. A reason found moves it to Keep, with that reason. Every Keep entry states its reason.
    - **Delete:** nothing uses it, and no reason to keep survived.
