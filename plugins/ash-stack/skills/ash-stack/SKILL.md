@@ -37,7 +37,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | Showing a flow, mechanic or interaction as a short clip | [Clip Proof](../clip-proof/SKILL.md) |
 | Learning a topic to mastery | [Teach Back](../teach-back/SKILL.md) |
 
-**Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` plugin if it is installed: `scene-check`, `derive-rules`, `domain-contract`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`, `asset-touch`. If it is not installed, say so.
+**Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` skills: `scene-check`, `derive-rules`, `domain-contract`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`, `asset-touch`. They can come from the installed plugin or from copies in the project. If neither has them, say so.
 
 **Close calls**
 - Human Mode observes what happened. Evidence Mapper assesses support. Journey Verifier designs the journey check.
