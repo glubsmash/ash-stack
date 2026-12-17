@@ -109,46 +109,52 @@ Verify understanding and make sure a teammate can act on the result.
 
 ---
 
-## Final Output: The One-Page Brief
+## Final Output: Your Problem Lab Record
 
-At the end of the session, output the brief below (and save it to `.ash/problems/<slug>.md` if the user wants a saved record).
+At the end of the session, **always save** the record below to `.ash/problems/<YYYY-MM-DD>-<slug>.md` (if `.ash/` is not ignored by version control, add it to `.git/info/exclude`) and show it in chat.
+
+**Use the user's own words:** Assemble the record from the user's own phrasing and reasoning across the stages—lightly structured so it reads coherently, never rewritten into AI jargon or padded with ideas they did not produce.
 
 ```markdown
-# Problem Lab Brief: <Short Title>
+# Problem Lab Record: <Short Title>
 
+**Date:** <YYYY-MM-DD>
 **Status:** Ready to implement | Needs evidence | Needs a decision or help
 
 ## Share Block (Copy-Paste for Lead / Issue / PR)
-- **Problem:** <What is happening, who it affects, why it matters>
+- **Problem:** <What is happening, who it affects, why it matters — in your words>
 - **Task:** <What changes, out of scope, done criteria>
 - **Proposal:** <Recommendation, main trade-off, remaining uncertainty>
 - **Ask / Next Step:** <Decision needed, or first small test to run>
 
 ---
 
-## Working Notes
-### 1. Real Goal (no solution)
-<One sentence>
+## How I Worked Through It (In My Own Words)
+### 1. Where I Started → The Real Goal
+- **Initial thought:** <What you first thought the problem or solution was>
+- **Real goal (no solution):** <One sentence in your own words>
 
-### 2. Verified Facts vs. Assumptions
+### 2. What I Verified vs. What I Assumed
 | Verified Facts (with evidence) | Crossed-Out / Unresolved Assumptions (blocking or non-blocking) |
 | --- | --- |
 
-### 3. Parts & Minimum Version
+### 3. Parts & Simplest Version
 <Brief breakdown or small Mermaid diagram + simplest viable version>
 
-### 4. Proposed Solution
+### 4. My Proposal & Rules
 - **Options considered:** ...
 - **Chosen approach & why:** ...
+- **Rules / Invariants:** ...
 
-### 5. Rules / Invariants
-- ...
-
-### 6. First Small Test
+### 5. My First Small Test
 - **Riskiest belief:** ...
 - **Prediction / Observable result:** ...
 - **Failure criterion / Next action:** ...
 ```
+
+When handing over the record, tell the user directly:
+1. Where the file is saved (`.ash/problems/<YYYY-MM-DD>-<slug>.md`).
+2. To **keep it (or copy it into their own notes)** so they can look back at their own reasoning, problem framing, and proposal next time they hit a hard problem.
 
 End the session with one reflection question to build independence:
 **"Which stage could you do on your own or skip next time, and why?"**
