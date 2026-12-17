@@ -36,6 +36,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | Turning a workflow into a reusable recipe | [Create Recipe](../create-recipe/SKILL.md) |
 | Showing a flow, mechanic or interaction as a short clip | [Clip Proof](../clip-proof/SKILL.md) |
 | Learning a topic to mastery | [Teach Back](../teach-back/SKILL.md) |
+| Thinking through a problem from first principles before coding, and communicating the proposal | [Problem Lab](../problem-lab/SKILL.md) |
 
 **Game work.** If the task is about a game system, mechanic, scene or its tests, use the `ash-stack-games` skills: `scene-check`, `derive-rules`, `domain-contract`, `apply-rules`, `test-scenario`, `test-lock`, `test-environment`, `asset-touch`. They can come from the installed plugin or from copies in the project. If neither has them, say so.
 
