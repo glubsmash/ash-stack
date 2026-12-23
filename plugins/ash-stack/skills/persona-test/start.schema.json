@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "required": [
+    "task",
+    "observation"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "task": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "observation": {
+      "type": "string",
+      "pattern": "\\S"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "background",
+    "motivation",
+    "circumstances",
+    "models",
+    "traits"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "background": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "motivation": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "circumstances": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "models": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "traits": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    }
+  }
+}

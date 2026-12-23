@@ -1,0 +1,104 @@
+{
+  "type": "object",
+  "required": [
+    "profile_version",
+    "source",
+    "task",
+    "conditions",
+    "variant",
+    "evidence",
+    "steps",
+    "stop"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "profile_version": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "source": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "task": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "conditions": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "variant": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "evidence": {
+      "type": "string",
+      "enum": [
+        "hypothetical",
+        "simulated",
+        "interactive"
+      ]
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "observation",
+          "noticed",
+          "belief",
+          "action",
+          "expectation",
+          "state",
+          "status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "observation": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "noticed": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "belief": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "action": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "expectation": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "state": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "act",
+              "done",
+              "quit"
+            ]
+          }
+        }
+      }
+    },
+    "stop": {
+      "type": "string",
+      "enum": [
+        "done",
+        "quit",
+        "limit",
+        "blocked"
+      ]
+    }
+  }
+}

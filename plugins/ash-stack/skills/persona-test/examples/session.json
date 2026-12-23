@@ -1,0 +1,20 @@
+{
+  "profile_version": "coop-v1",
+  "source": "synthetic",
+  "task": "Join your friend's game.",
+  "conditions": "shared screen, one turn",
+  "variant": "session",
+  "evidence": "hypothetical",
+  "steps": [
+    {
+      "observation": "P1 READY | P2 + | A START",
+      "noticed": "P2",
+      "belief": "A might join me.",
+      "action": "Press A",
+      "expectation": "P2 ready",
+      "state": "curious",
+      "status": "act"
+    }
+  ],
+  "stop": "limit"
+}
