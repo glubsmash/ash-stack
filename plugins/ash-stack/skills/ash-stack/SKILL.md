@@ -20,6 +20,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | Intent spans many messages or sessions | [Intent Log](../intent-log/SKILL.md) |
 | A change will touch an existing system or an authored asset, before any edit | [Touch Plan](../touch-plan/SKILL.md) |
 | A change may affect connected things | [Impact Mapper](../impact-mapper/SKILL.md) |
+| Review usability, compare designs, test a proposal or learning, audit assumptions or diagnose feedback | [Recipe Book](../recipe-book/SKILL.md) |
 | A reader, player or user might interpret something differently than intended | [Persona Test](../persona-test/SKILL.md) |
 | A result lacks context to show what happened | [Human Mode](../human-mode/SKILL.md) |
 | A claim needs support | [Evidence Mapper](../evidence-mapper/SKILL.md) |

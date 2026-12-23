@@ -1,6 +1,6 @@
 ---
 name: recipe-book
-description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, a change to an authored asset, seeing an idea before a spec, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, or hardening work from corrections; skip when one skill handles the task."
+description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, a change to an authored asset, seeing an idea before a spec, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, hardening work from corrections, reviewing usability or regressions, testing proposals, comparing designs, checking independent learning, auditing assumptions, or diagnosing feedback; skip when one skill handles the task."
 ---
 
 # Recipe Book
@@ -14,6 +14,8 @@ A recipe is an ordered set of ash-stack skills for one workflow. Match the task 
 5. **Carry guardrails.** Before changing something, check the active "do not touch" instructions and accepted decisions relevant to the change.
 
 Return the requested result, the meaningful open questions, and any material limits. Report skipped work when the user needs it to understand the result. Write in the [style note](../../STYLE.md) style.
+
+For participant work, delegate isolation, profiles, session records and evidence limits to `persona-test`. If the simulation cannot run, mark it unrun and continue independent checks.
 
 ## Recipes
 
@@ -31,3 +33,9 @@ Return the requested result, the meaningful open questions, and any material lim
 - **Design Refinement.** The user trims, renames or reorders a proposed structure. `recipes/design-refinement.md`
 - **Domain Design.** Define a gameplay feature, develop its spec, or prepare an implementation issue that needs a connected gameplay model. Needs `ash-stack-games`. `recipes/domain-design.md`
 - **Games Verify.** A game mechanic was added or changed and needs verifying. Needs `ash-stack-games`. `recipes/games-verify.md`
+- **Experience Review.** Does the experience match our intent? Can newcomers start unaided? Did usability regress? Includes Cold Start and Experience Regression. `recipes/experience-review.md`
+- **Proposal Pressure Test.** What could an audience misunderstand or challenge before I present this? `recipes/proposal-pressure-test.md`
+- **Design Bake-Off.** Which alternative best serves the user? `recipes/design-bake-off.md`
+- **Learning Journey.** Can someone apply what they learned after the prompts disappear? `recipes/learning-journey.md`
+- **Assumption Audit.** What must users notice, understand, value or do for this idea to work? `recipes/assumption-audit.md`
+- **Feedback Diagnosis.** Someone reported a problem or requested a fix. What actually needs changing? `recipes/feedback-diagnosis.md`
