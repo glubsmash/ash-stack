@@ -1,6 +1,6 @@
 ---
 name: paper-prototype
-description: Make a rough prototype of an idea, such as a product, service, tool or experience, that a person can use before any code or architecture, with the agent playing the computer. Use to find UX problems early and settle how people will use an idea; skip when only the look is open (use Previs) or no direction is chosen (use Thumbnails).
+description: Make a rough prototype of an idea, such as a product, service, tool or experience, that a person can use before any code or architecture, with the agent running it. Use to find UX problems early and settle how people will use an idea; skip when only the look is open (use Previs) or no direction is chosen (use Thumbnails).
 ---
 
 # Paper Prototype
@@ -12,7 +12,7 @@ Previs is looked at. A paper prototype is used. Keep the words, choices, order a
 3. **Try it with the owner.** The owner is the first participant. Give the goal, then one card at a time. Do not explain a card. Let them try anything. When no card answers an action, log a gap; do not invent an answer.
 4. **Review.** Sort what happened into works, confuses, missing, and not the vision. The owner decides what changes.
 5. **Revise and try again.** Change the cards, not the participant. If the idea itself fails, return to [Thumbnails](../thumbnails/SKILL.md).
-6. **Try it with personas.** When the owner accepts the cards, use [Persona Test](../persona-test/SKILL.md). Ask whether personas get images, text or both. Default to images when they can see them. Review and revise again.
+6. **Try it with personas.** When the owner accepts the cards, use [Persona Test](../persona-test/SKILL.md). It asks whether they get images, text or both. Review and revise again.
 
 Stop when a participant can finish the goal unaided and the owner accepts how it is used, or when the owner stops.
 

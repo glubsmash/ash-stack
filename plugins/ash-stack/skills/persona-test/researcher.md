@@ -26,7 +26,9 @@ python3 scripts/persona.py brief profile.json start.json private.json --image op
 python3 scripts/persona.py show next.png
 ```
 
-Send the output of `show` as the next observation. Attach the image directly when the runtime allows it. In the first reply, check that `noticed` names something only the image shows. If the participant cannot open it, report unrun or restart in text. Do not switch views mid-session. Start `conditions` in the log with `view: image`, `view: text` or `view: both`, so that `compare` rejects unlike views. Log each image by its original name.
+For images only, set `observation` in the start file to "See the image." For both, send the text description with every image.
+
+Send the output of `show` as the next observation. Attach the image directly when the runtime allows it. For images only, check that `noticed` in the first reply names something from the image. If the participant cannot open it, report unrun or restart in text. Do not switch views mid-session. Start `conditions` in the log with `view: image`, `view: text` or `view: both`, so that `compare` rejects unlike views. Log each image by its original name.
 
 ## Operate and record
 

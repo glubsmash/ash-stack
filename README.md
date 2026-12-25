@@ -11,7 +11,7 @@ The `recipe-book` skill holds saved paths through several skills for a known wor
 
 Use [Domain Design](plugins/ash-stack/skills/recipe-book/recipes/domain-design.md) to turn a game design document into approved rules, state ownership, and planned checks.
 
-Use [Persona Test](plugins/ash-stack/skills/persona-test/SKILL.md) to simulate a first encounter with a fresh participant. It requires a runtime that can omit parent history. Try `$ash-stack:persona-test Give a first-time player the opening screen and see what they do next.`
+Use [Persona Test](plugins/ash-stack/skills/persona-test/SKILL.md) to simulate a first encounter with a fresh participant. It requires a runtime that can omit parent history. Try `$ash-stack:persona-test Give a first-time customer the booking page and see what they do next.`
 
 Use [Paper Prototype](plugins/ash-stack/skills/paper-prototype/SKILL.md) to try an idea before any code. Try `$ash-stack:paper-prototype Let me try the booking flow before we build it.`
 
