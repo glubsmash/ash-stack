@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper prototype</title>
+<style>
+  body { margin: 0; padding: 1rem; background: #ddd8cc; color: #222; font: 1.15rem/1.5 "Comic Sans MS", "Chalkboard SE", "Comic Neue", cursive; }
+  main { max-width: 44rem; margin: auto; }
+  .card { background: #fffef8; border: 3px solid #222; border-radius: 12px 5px 14px 6px; padding: 1.5rem; margin: 1rem 0; min-height: 20rem; }
+  .card img { max-width: 100%; }
+  .box { border: 2px dashed #555; padding: 1rem; margin: 1rem 0; text-align: center; }
+  button { font: inherit; color: inherit; background: #fff; border: 2px solid #222; border-radius: 8px 4px 9px 5px; padding: .5rem 1rem; margin: .25rem .25rem .25rem 0; cursor: pointer; }
+  button:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+  .notes, #operator, details { font: .95rem/1.5 system-ui, sans-serif; }
+  .notes { background: #fff3b0; padding: .5rem 1rem; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { border: 1px solid #777; padding: .4rem; text-align: left; }
+  textarea { width: 100%; min-height: 10rem; box-sizing: border-box; font: inherit; }
+  [hidden], .only nav, .only #status, .only details { display: none !important; }
+  @media print {
+    body { background: #fff; }
+    nav, #status, #operator, details, .notes { display: none !important; }
+    .card, .card[hidden] { display: block !important; }
+    .card + .card { break-before: page; }
+  }
+</style>
+</head>
+<body>
+<main id="cards">
+
+  <!-- Example cards. Replace them. See cards.md. -->
+  <section class="card" id="card-1">
+    <h1>Book a repair visit</h1>
+    <div class="box">Next free visit: Tuesday, 10:00</div>
+    <button data-go="card-2">Request this time</button>
+    <button>See other times</button>
+    <div class="notes">This is the only free visit this week.</div>
+  </section>
+
+  <section class="card" id="card-2">
+    <h1>Request sent</h1>
+    <div class="box">We will confirm your visit soon.</div>
+    <button data-go="card-3">Wait for an answer</button>
+    <button data-go="card-1">Cancel request</button>
+    <div class="notes">Leave a real pause before card 3.
+      <button data-go="card-1">Asks to change the time</button></div>
+  </section>
+
+  <section class="card" id="card-3">
+    <h1>Your visit is booked</h1>
+    <div class="box">Tuesday, 10:00. Kim will come to you.</div>
+    <button data-go="card-1">Cancel visit</button>
+    <div class="notes">The goal is met here.</div>
+  </section>
+
+</main>
+<main>
+  <p id="status" role="status"></p>
+  <nav>
+    <button id="other">I want to do something else</button>
+    <button id="toggle" aria-pressed="false" hidden>Operator</button>
+  </nav>
+  <section id="operator" hidden>
+    <h2>Operator sheet</h2>
+    <table><thead><tr><th>On</th><th>If they</th><th>Show</th></tr></thead><tbody id="sheet"></tbody></table>
+  </section>
+  <details>
+    <summary>Session log</summary>
+    <p><label for="log">Copy this before you close or reload the page.</label></p>
+    <textarea id="log"></textarea>
+  </details>
+</main>
+<script>
+  const $ = id => document.getElementById(id);
+  const cards = [...document.querySelectorAll('.card')];
+  const target = b => cards.find(c => c.id === b.dataset.go);
+  let current = cards[0], operator = false;
+  const mode = new URLSearchParams(location.search);
+  document.body.classList.toggle('only', mode.has('only'));
+  $('toggle').hidden = !mode.has('operator');
+
+  function render() {
+    for (const c of cards) {
+      c.hidden = !operator && c !== current;
+      for (const n of c.querySelectorAll('.notes')) n.hidden = !operator;
+    }
+    $('operator').hidden = !operator;
+    $('toggle').setAttribute('aria-pressed', operator);
+  }
+  // shortcut: the log lives only in the page, save it to storage if sessions get long
+  const log = line => { $('log').value += line + '\n'; };
+  function note(kind, what) {
+    log(`${kind} ${current.id}: ${what}`);
+    $('status').textContent = 'Noted. Tell the person running this, or try something else.';
+  }
+  function open() {
+    current = cards.find(c => '#' + c.id === location.hash) || cards[0];
+    $('status').textContent = '';
+    render();
+  }
+
+  for (const c of cards) for (const b of c.querySelectorAll('button')) {
+    const row = $('sheet').insertRow();
+    for (const text of [c.id, b.textContent.trim(), target(b)?.id ?? 'no card']) row.insertCell().textContent = text;
+    b.onclick = () => {
+      current = c;
+      if (!target(b)) return note('GAP', b.textContent.trim());
+      log(`${c.id}: ${b.textContent.trim()} -> ${b.dataset.go}`);
+      operator = false;
+      if (location.hash === '#' + b.dataset.go) open(); else location.hash = b.dataset.go;
+    };
+  }
+  $('other').onclick = () => { const what = prompt('What do you want to do?'); if (what?.trim()) note('ASKED', what.trim()); };
+  $('toggle').onclick = () => { operator = !operator; render(); };
+  addEventListener('hashchange', open);
+  open();
+</script>
+</body>
+</html>

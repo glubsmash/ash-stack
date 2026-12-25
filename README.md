@@ -4,14 +4,16 @@ Ash Stack provides small skills for shaping work. Each skill is short and can be
 
 | Plugin | Skills |
 |---|---|
-| `ash-stack` (core) | Baton Pass, Beat Planner, Gatekeeper, Spec Builder, Previs, Oops Log, Tripwire Maker, Evidence Mapper, Gap Finder, Touch Plan, Impact Mapper, Human Mode, Persona Test, Journey Verifier, Workflow Reset, Intent Log, Interrogate, In My Words, What Am I Saying, Ashlop, Illustrate, Picture It, Mum Mode, Spring Clean, Recipe Book, Create Recipe, Clip Proof, Teach Back, Problem Lab |
+| `ash-stack` (core) | Baton Pass, Beat Planner, Gatekeeper, Spec Builder, Previs, Thumbnails, Paper Prototype, Oops Log, Tripwire Maker, Evidence Mapper, Gap Finder, Touch Plan, Impact Mapper, Human Mode, Persona Test, Journey Verifier, Workflow Reset, Intent Log, Interrogate, In My Words, What Am I Saying, Ashlop, Illustrate, Picture It, Mum Mode, Spring Clean, Recipe Book, Create Recipe, Clip Proof, Teach Back, Problem Lab |
 | `ash-stack-games` | Scene Check, Derive Rules, Domain Contract, Apply Rules, Test Scenario, Test Lock, Test Environment, Asset Touch |
 
-The `recipe-book` skill holds saved paths through several skills for a known workflow. It has 20 recipes (Close and Harden, Orient, Merge Readiness, Scoped Change, Authored Change, Idea Pitch, Decision Batch, Explain, Pre-Merge Review, Handoff, Issue for Next Worker, Design Refinement, Domain Design, Games Verify, Experience Review, Proposal Pressure Test, Design Bake-Off, Learning Journey, Assumption Audit, and Feedback Diagnosis). Domain Design and Games Verify need `ash-stack-games`. Agents check it when a task looks like a known workflow. Use `create-recipe` to write a new one.
+The `recipe-book` skill holds saved paths through several skills for a known workflow. It has 21 recipes (Close and Harden, Orient, Merge Readiness, Scoped Change, Authored Change, Idea Pitch, Prototype Loop, Decision Batch, Explain, Pre-Merge Review, Handoff, Issue for Next Worker, Design Refinement, Domain Design, Games Verify, Experience Review, Proposal Pressure Test, Design Bake-Off, Learning Journey, Assumption Audit, and Feedback Diagnosis). Domain Design and Games Verify need `ash-stack-games`. Agents check it when a task looks like a known workflow. Use `create-recipe` to write a new one.
 
 Use [Domain Design](plugins/ash-stack/skills/recipe-book/recipes/domain-design.md) to turn a game design document into approved rules, state ownership, and planned checks.
 
-Use [Persona Test](plugins/ash-stack/skills/persona-test/SKILL.md) to simulate a first encounter with a fresh participant. It requires a runtime that can omit parent history. Try `$ash-stack:persona-test Give a first-time player the opening screen and see what they do next.`
+Use [Persona Test](plugins/ash-stack/skills/persona-test/SKILL.md) to simulate a first encounter with a fresh participant. It requires a runtime that can omit parent history. Try `$ash-stack:persona-test Give a first-time customer the booking page and see what they do next.`
+
+Use [Paper Prototype](plugins/ash-stack/skills/paper-prototype/SKILL.md) to try an idea before any code. Try `$ash-stack:paper-prototype Let me try the booking flow before we build it.`
 
 Skills follow the [style note](plugins/ash-stack/STYLE.md): simplified technical English and about 250 words or fewer. Parked ideas are in [BACKLOG.md](BACKLOG.md).
 

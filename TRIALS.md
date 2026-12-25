@@ -1,0 +1,43 @@
+# Trial Log
+
+What happened when the design skills were used, and what changed because of it. Add an entry when something is observed. Record the evidence before the conclusion. Keep withdrawn entries. Leave out private project details.
+
+Status: **done** (in the skills), **approved** (edit agreed, not made), **open** (to discuss), **held** (worked, no edit needed), **withdrawn**.
+
+## Trials 1 and 2: one idea, an agent played the owner
+
+| Observed | Status |
+|---|---|
+| The first prototype gave the answer away, so using it proved nothing. | done: start from the person, and make the biggest worry something they try |
+| The owner could not use the second prototype. The page needed other files beside it. | done: one self-contained file, checked alone in an empty folder |
+| The facilitator scored its own changes and steered the second run. | done: dropped the scores; an independent reviewer sees the evidence first |
+
+These trials do not show that the new wording caused the better second result.
+
+## Trial 3: a new idea, the real owner took part (in progress)
+
+The idea is an authoring tool. The facilitator passes messages both ways. The skills stay unchanged until the trial ends.
+
+| # | Observed | Status |
+|---|---|---|
+| 1 | The owner's new ideas came after a sketch, a trial or a concrete example, not after open questions. | held |
+| 2 | The owner asked for a sketch when the agent offered a mock-up. Going back to a sketch is normal. | open |
+| 3 | The first usable version came after six owner replies. Ask the owner if that felt slow. | open |
+| 4 | One sketch was not understood without an explanation. | open: see 9 |
+| 5 | The agent named the next prototype, then stopped without making it or asking. | approved: see 14 |
+| 6 | After the first trial, the agent did not ask what the owner did or found hard. | open |
+| 7 | Every page opened alone until the third set of sketches, which lost its pictures away from its folder. The one-file rule is in `paper-prototype`, not `thumbnails`. | open: add the rule to `thumbnails` |
+| 8 | The owner could not tell apart the test instructions, the stand-in controls, the scene and the prototype's own controls. | open |
+| 9 | Sketches had the right roughness, but some did not say what made them different. Each could say in one line what the person does differently, with the same example in all. | open |
+| 10 | The facilitator thought a result was wrong and unnoticed. The owner had intended it. | withdrawn |
+| 11 | The agent called a trial passed when the owner said they managed it, and did not ask what was hard. | open: see 6 |
+| 12 | The owner wanted personas to make their own scenarios, not only finish a set task. No skill covers this. | approved: extend `persona-test` |
+| 13 | The owner wanted to know how far the idea stretches before refining how it feels. No skill has this step. | approved: see 14 |
+| 14 | The agent suggested one next direction, and the owner wanted another. `prototype-loop` offers only more or less finish. The agent never opened it. | approved: offer stretch, zoom out, refine, check or settle, recommend one, and let the owner choose. End `thumbnails` and `paper-prototype` with a link to this step |
+| 15 | Personas pitched a scenario before they saw the tool's parts. The gap between the pitch and the plan showed what the tool could not do. | open: candidate for 12 |
+| 16 | The agent's report left out what the personas made. It was only in a linked file. | open |
+| 17 | Personas wrote plans and never used the prototype. The owner had to imagine the results. The facilitator's request did not ask for use either. | open: with 12, author personas build in a usable version and see each result, and the owner can play what they made |
+| 18 | The owner could not tell where learnings were kept. Records were outside version control. No skill says where to keep them. | open |
+| 19 | The next sketches used the real place, showed one moment in all four, and gave each a one-line action and a cost. The test control sat apart from the scene. The owner found this only somewhat clearer: in still pictures, the scene, the tool and the test control still look like one thing. | open: 8 is not settled. Check it again in the usable version |
+
+**Limits so far:** One owner and one idea. The facilitator wrote two of the owner's messages, which the owner approved. The persona findings are guesses, because nobody used the prototype.

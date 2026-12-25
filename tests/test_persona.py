@@ -1,4 +1,6 @@
 import runpy
+import shutil
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -54,3 +56,16 @@ class PersonaTest(unittest.TestCase):
         right["task"] = "Other"
         with self.assertRaises(ValueError):
             api["compare"](left, right)
+
+    def test_image_name_hidden(self):
+        with tempfile.TemporaryDirectory() as folder:
+            image = Path(folder) / "confusing-variant.PNG"
+            image.write_bytes(b"pixels")
+            message = api["show"](image)
+            staged = Path(message.split("now: ")[1])
+            self.addCleanup(shutil.rmtree, staged.parent)
+            self.assertNotIn("confusing", message)
+            self.assertEqual([p.name for p in staged.parent.iterdir()], ["view.png"])
+            self.assertEqual(staged.read_bytes(), b"pixels")
+            with self.assertRaises(ValueError):
+                api["show"](Path(folder) / "notes.md")
