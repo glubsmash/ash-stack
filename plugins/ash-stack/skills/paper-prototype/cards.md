@@ -9,7 +9,7 @@ A card is one thing the participant meets: a screen, a message, a page, a sound,
 3. **What happens next.** The card that each action leads to.
 4. **Operator notes.** Anything the operator must remember, such as "the visit is now booked". Participants never see these.
 
-Never put a hint, a label for the reader or the test question on the card itself.
+Never put a hint, a label for the reader or the test question on the card itself. A button must not repeat the task's words. Leave out targets, scores and arrows that show the right answer. If the idea itself includes such help, people must still be able to judge for themselves and get it wrong.
 
 ## Medium
 
