@@ -13,7 +13,22 @@ python3 scripts/persona.py validate examples/session.json
 python3 scripts/persona.py compare examples/session.json examples/variant.json
 ```
 
-Review stdout before sending it verbatim. The script limits fields and checks literal phrases. It cannot detect paraphrases or enforce a launch setting. Confirm no inherited history or relevant ambient project instructions. A fresh conversation can still share tools, memory and files. Disable access where supported. Never give the participant file paths or access tasks. If the runtime exposes study details, the participant uses tools, or the facilitator gives a hint, discard the run. Restart cleanly or report unrun.
+Review stdout before sending it verbatim. The script limits fields and checks literal phrases. It cannot detect paraphrases or enforce a launch setting. Confirm no inherited history or relevant ambient project instructions. A fresh conversation can still share tools, memory and files. Disable access where supported. Never give the participant access tasks, or file paths other than a staged image. If the runtime exposes study details, the participant uses a tool for anything but opening that image, or the facilitator gives a hint, discard the run. Restart cleanly or report unrun.
+
+## Choose the view
+
+Ask whether participants get images, text or both. Default to images when the material is visual and the participant can see them. Text suits readers, quick checks and models without vision. Describe only what is visible, and drop no detail that could mislead.
+
+Look at each image first. Remove annotations, study labels and private data; the script cannot read them. Stage it with the script, which copies it under a neutral name in its own folder:
+
+```sh
+python3 scripts/persona.py brief profile.json start.json private.json --image opening.png
+python3 scripts/persona.py show next.png
+```
+
+Send the output of `show` as the next observation. Attach the image directly when the runtime allows it. In the first reply, check that `noticed` names something only the image shows. If the participant cannot open it, report unrun or restart in text. Do not switch views mid-session. Start `conditions` in the log with `view: image`, `view: text` or `view: both`, so that `compare` rejects unlike views. Log each image by its original name.
+
+## Operate and record
 
 For each act, perform only the authorised action in a safe test environment. Send the resulting user-facing observation alone via followup_task on the same agent. Never paste a transcript or tool dump. Stop on done, quit, the limit, or unavailable feedback. Record each observation alongside its response. Mark blocked actions explicitly. Never infer an unseen result. After closing, optionally probe for the private phrase without revealing it. Exclude that probe from the log. Failure to recall is only a smoke test.
 

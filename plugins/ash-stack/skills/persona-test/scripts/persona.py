@@ -1,6 +1,8 @@
 """Validate local records and build an allowlisted participant message."""
 import argparse
 import json
+import shutil
+import tempfile
 from itertools import zip_longest
 from pathlib import Path
 import unicodedata
@@ -60,6 +62,16 @@ def brief(profile, start, private):
     return (ROOT / "participant.md").read_text(encoding="utf-8") + "\n" + body
 
 
+def show(image):
+    """Copy an image away from telling names and neighbouring files."""
+    source = Path(image)
+    if source.suffix.lower() not in (".png", ".jpg", ".jpeg", ".webp", ".gif"):
+        raise ValueError("unsupported image type")
+    staged = Path(tempfile.mkdtemp()) / ("view" + source.suffix.lower())
+    shutil.copyfile(source, staged)
+    return "Look at this image. It is what is in front of you now: " + str(staged)
+
+
 def compare(left, right):
     for record in (left, right):
         validate(record, "session")
@@ -84,10 +96,16 @@ def main():
         sub = commands.add_parser(command)
         for field in fields:
             sub.add_argument(field, type=read)
+        if command == "brief":
+            sub.add_argument("--image")
+    commands.add_parser("show").add_argument("image")
     args = parser.parse_args()
     try:
         if args.command == "brief":
-            print(brief(args.profile, args.start, args.private))
+            message = brief(args.profile, args.start, args.private)
+            print(message + ("\n" + show(args.image) if args.image else ""))
+        elif args.command == "show":
+            print(show(args.image))
         elif args.command == "compare":
             print(json.dumps(compare(args.left, args.right), ensure_ascii=False, indent=2))
         else:

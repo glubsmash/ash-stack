@@ -12,6 +12,8 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | Work that will end in a PR, in a repo with a Gatekeeper policy | [Gatekeeper](../gatekeeper/SKILL.md) |
 | Work needs a spec, or a spec issue needs building out | [Spec Builder](../spec-builder/SKILL.md) |
 | A feature needs picturing before the spec: its look, journey, states or tools | [Previs](../previs/SKILL.md) |
+| An idea could go several ways and needs rough options to pick from | [Thumbnails](../thumbnails/SKILL.md) |
+| How people will use an idea needs trying before any code | [Paper Prototype](../paper-prototype/SKILL.md) |
 | Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
 | Task is unclear, large or easy to misread | [In My Words](../in-my-words/SKILL.md) |
 | An agent mistake, recurring error, or correction needs recording | [Oops Log](../oops-log/SKILL.md) |
@@ -50,6 +52,8 @@ Match the situation to one skill, read it, and follow it within the user's scope
 - Touch Plan says how the change is made. Impact Mapper says what it affects.
 - Illustrate explains. Picture It makes the image. Mum Mode sets the audience.
 - Previs plans a pack of visuals for a feature and gets the owner's review. Illustrate, Picture It and Clip Proof each make one visual.
+- Thumbnails chooses a direction. Paper Prototype tries one by using it. Previs shows it for review.
+- Paper Prototype makes the thing to try. Persona Test supplies simulated people to try it.
 - Mum Mode and Illustrate explain. Teach Back teaches and tests until the user masters it.
 - Journey Verifier checks the flow. Clip Proof shows it.
 - This router picks one skill. Recipe Book runs a saved path through several. Gatekeeper picks the path from the project's policy.
