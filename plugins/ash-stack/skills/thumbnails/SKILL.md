@@ -14,4 +14,4 @@ Thumbnails answer one question: which direction? Keep them too rough to argue ab
 5. **Let the owner react.** They pick, combine or reject. Ask what drew them to a choice. Give your own pick after theirs, or when they ask.
 6. **Go again or stop.** On a mix or a "none of these", make a new round from the reason. Number each new sheet and keep the old ones.
 
-Stop when the owner chooses one direction. Return the choice, the reason, what was rejected and why, and the riskiest question to test next. [Paper Prototype](../paper-prototype/SKILL.md) can start from that. Write in the [style note](../../STYLE.md) style.
+Stop when the owner chooses one direction. Return the choice, the reason, what was rejected and why, and where the people who use it are most likely to struggle, as a guess to test next. [Paper Prototype](../paper-prototype/SKILL.md) can start from that. Write in the [style note](../../STYLE.md) style.

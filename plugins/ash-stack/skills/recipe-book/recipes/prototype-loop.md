@@ -1,7 +1,7 @@
 # Prototype Loop
 **When:** An idea needs to be tried, reviewed and improved before a spec, at rising fidelity.
 **Steps:**
-1. Pick the lowest pass that can answer the riskiest question. Start later when earlier passes are already settled.
+1. Pick the lowest pass that can answer the question that matters most to the people who will use it. The owner chooses the question. Start later when earlier passes are already settled.
    - Which direction: `thumbnails`
    - How it is used: `paper-prototype`
    - Whether it works when it runs: `prototype`, if it is installed, rough first and then close to final
