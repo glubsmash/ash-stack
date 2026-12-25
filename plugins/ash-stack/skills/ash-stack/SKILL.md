@@ -11,9 +11,9 @@ Match the situation to one skill, read it, and follow it within the user's scope
 |---|---|
 | Work that will end in a PR, in a repo with a Gatekeeper policy | [Gatekeeper](../gatekeeper/SKILL.md) |
 | Work needs a spec, or a spec issue needs building out | [Spec Builder](../spec-builder/SKILL.md) |
-| A feature needs picturing before the spec: its look, journey, states or tools | [Previs](../previs/SKILL.md) |
+| Someone wants to review how an idea looks, or see its parts and stages, before the spec | [Previs](../previs/SKILL.md) |
 | An idea could go several ways and needs rough options to pick from | [Thumbnails](../thumbnails/SKILL.md) |
-| How people will use an idea needs trying before any code | [Paper Prototype](../paper-prototype/SKILL.md) |
+| Someone wants to know what the finished experience would be like, or to try a way of doing something before it exists | [Paper Prototype](../paper-prototype/SKILL.md) |
 | Rough question or prompt, not yet sent | [What Am I Saying](../what-am-i-saying/SKILL.md) |
 | Task is unclear, large or easy to misread | [In My Words](../in-my-words/SKILL.md) |
 | An agent mistake, recurring error, or correction needs recording | [Oops Log](../oops-log/SKILL.md) |

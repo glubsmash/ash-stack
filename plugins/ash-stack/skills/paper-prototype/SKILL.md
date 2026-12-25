@@ -1,25 +1,20 @@
 ---
 name: paper-prototype
-description: Make a rough prototype of an idea, such as a product, service, tool or experience, that a person can use before any code or architecture, with the agent running it. Use to find UX problems early and settle how people will use an idea; skip when only the look is open (use Previs) or no direction is chosen (use Thumbnails).
+description: Make a rough version of an idea, such as a product, service, tool or experience, that a person can use before any code or architecture. Use when someone wants to know what the finished thing would be like to use, or to find UX problems early; skip when only the look is open (use Previs) or no direction is chosen (use Thumbnails).
 ---
 
 # Paper Prototype
 
-Previs is looked at. A paper prototype is used. Keep the words, choices, order and consequences real. Fake the art, the data and the code.
+Previs is looked at. A paper prototype is used. Keep what people need to judge the result real: the words, choices, order and consequences. Use the simplest substitute for everything else.
 
-1. **Frame it with the owner.** Draft these in one short message. Wait for the owner's answer before you make a card:
-   - **Person:** who takes part, where they start, what they want, and what they would wonder or worry about along the way.
-   - **Vision:** one sentence that must stay true for this to still be the idea.
-   - **Risk to the participant:** where they could get lost, give up, be let down or be harmed. Not the risk of building it. You are not the participant, so start from what real people said or did. Mark anything else as a guess.
-   - **Change of mind:** what result would prove the idea wrong.
-2. **Make the cards.** Each card meets something the person would wonder at that moment, and lets them find the answer by trying. Remake any card that repeats the task, points to the answer or asks what nobody would ask. Their biggest worry must be something they can try, not text they read. Cover one goal, from start to end, with the mistakes, waiting and dead ends around the chosen risk. Start with about 5 to 10. Tell the owner what you left out, so they can put it back. Follow the [card guide](cards.md).
-3. **Try it with the owner.** Give the goal, then one card at a time. Explain nothing. When no card answers an action, log a gap; do not invent an answer.
-4. **Review.** Sort what happened into works, confuses, missing, and not the vision. Check it against step 1. The owner decides what changes.
-5. **Revise and try again.** Change the cards, not the participant. If the idea itself fails, return to [Thumbnails](../thumbnails/SKILL.md).
-6. **Try it with personas.** When the owner accepts the cards, use [Persona Test](../persona-test/SKILL.md). It asks whether they get images, text or both. Each persona starts at the first card of the latest version and acts until they finish, give up or reach the limit. Never show them only selected cards. After a change, use fresh personas.
+1. **Agree on the job first.** Study what exists now. In one short message, name the job the person came to do, or ask which to try first if several fit. Say who takes part, where they start, why they want this, what worries them most, what must stay true to the vision, and what result would prove the idea wrong. Use what real people said or did, and mark guesses. The worry is the person's, not the risk of building it. When the owner confirms, make the first usable version. Ask more only when the answer would change what people need to try.
+2. **Make the cards.** Follow one goal from start to end, with likely mistakes, waiting and dead ends. Let the person act on their biggest worry. They must be able to tell a good result from a poor one for themselves. Where the idea prevents a poor result, let them meet that protection. Remove any card that gives away the answer or that the person would not care about. Tell the owner what you left out. Follow the [card guide](cards.md).
+3. **Try it with the owner.** Give the goal, not the steps. When no card answers an action, log a gap; do not invent an answer.
+4. **Review and revise.** Sort what happened into works, confuses, missing, and not the vision. Check it against the agreed job. The owner decides what changes. Change the cards and let the owner try again. If the idea itself fails, return to [Thumbnails](../thumbnails/SKILL.md).
+5. **Try it with personas.** When the owner accepts the cards, use [Persona Test](../persona-test/SKILL.md) on the latest version, from the first card. Give at least one persona a reason to meet the biggest worry, and enough turns to finish. After a change, use fresh personas.
 
-Stop when a participant can finish the goal in the latest version unaided, the biggest worry has been tried, and the owner accepts how it is used, or when the owner stops.
+Stop when someone can finish unaided on the latest version, the biggest worry has been tried and the owner accepts how it is used, or when the owner stops.
 
-Return the cards, the steps a person takes, what changed and why, the open questions, and who tried which version. Only real people show that people understand it. Suggest a trial with one when a wrong decision would be costly.
+Return the cards, the steps a person takes, what changed and why, the open questions, and who tried which version. Only real people show that people understand it. Suggest a trial with one when a mistake would be costly.
 
 Link the cards from the [Previs](../previs/SKILL.md) board when one exists. The steps feed the stories in [Spec Builder](../spec-builder/SKILL.md). Do not propose architecture. Write in the [style note](../../STYLE.md) style.

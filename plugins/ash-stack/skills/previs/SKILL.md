@@ -1,6 +1,6 @@
 ---
 name: previs
-description: Picture a feature before the spec and the build, with a pack of visuals the owner reviews on one board. Use after the problem and outcome are settled, when the work has a look, a journey, connected states or a tool; skip when no layer applies, or when someone needs to use the idea rather than look at it (use Paper Prototype).
+description: Picture an idea before the spec and the build, with a pack of visuals the owner reviews on one board: its look, parts and stages. Use after the problem and outcome are settled; skip when no layer applies, or when someone wants to know what it would be like to use (use Paper Prototype first).
 ---
 
 # Previs

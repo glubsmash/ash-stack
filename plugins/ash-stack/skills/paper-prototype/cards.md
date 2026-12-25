@@ -9,18 +9,18 @@ A card is one thing the participant meets: a screen, a message, a page, a sound,
 3. **What happens next.** The card that each action leads to.
 4. **Operator notes.** Anything the operator must remember, such as "the visit is now booked". Participants never see these.
 
-Never put a hint, a label for the reader or the test question on the card itself. A button must not repeat the task's words. Leave out targets, scores and arrows that show the right answer. If the idea itself includes such help, people must still be able to judge for themselves and get it wrong.
+Never put a hint, a label for the reader or the test question on the card itself. A button must not repeat the task's words. Leave out targets, scores and arrows that show the right answer, unless they belong to the idea.
 
 ## Medium
 
-Use whatever this agent can make that brings the participant closest to the idea. Mix them freely.
+Use whatever this agent can make that brings the participant closest to the idea. Mix them freely. Spend the effort on what the person must judge.
 
 - **Generated images** for a place, a person, an object or a screen. Check that the words in the image are right.
 - **Audio** for speech, music or alerts. Give a caption too.
 - **HTML and SVG** for screens with choices.
 - **Chat** when a quick description is enough.
 
-Keep one level of roughness across the cards. Never claim media that no tool made.
+Never claim media that no tool made.
 
 ## Template
 
@@ -35,4 +35,4 @@ When HTML suits the idea, copy [template.html](template.html) to `previs/<short 
 - Printing gives one card per page, without notes.
 - `paper.html?only#card-2` shows one card with nothing around it. Take persona screenshots from that address.
 
-Click through every action once before you hand it over. In the operator view, fix each action marked "no card", or keep it as a known gap. When someone uses the page alone, ask them to copy the session log back to you.
+If people open a file, give them one self-contained file. Copy it alone into an empty folder and try it there. Check that the content appears and the first action works. Click through every action once before you hand it over. In the operator view, fix each action marked "no card", or keep it as a known gap. When someone uses the page alone, ask them to copy the session log back to you.
