@@ -38,6 +38,6 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 16 | The agent's report left out what the personas made. It was only in a linked file. | open |
 | 17 | Personas wrote plans and never used the prototype. The owner had to imagine the results. The facilitator's request did not ask for use either. | open: with 12, author personas build in a usable version and see each result, and the owner can play what they made |
 | 18 | The owner could not tell where learnings were kept. Records were outside version control. No skill says where to keep them. | open |
-| 19 | The next sketches used the real place, showed one moment in all four, and gave each a one-line action and a cost. The test control sat apart from the scene. | open: does this settle 8 and 9? Ask the owner |
+| 19 | The next sketches used the real place, showed one moment in all four, and gave each a one-line action and a cost. The test control sat apart from the scene. The owner found this only somewhat clearer: in still pictures, the scene, the tool and the test control still look like one thing. | open: 8 is not settled. Check it again in the usable version |
 
 **Limits so far:** One owner and one idea. The facilitator wrote two of the owner's messages, which the owner approved. The persona findings are guesses, because nobody used the prototype.
