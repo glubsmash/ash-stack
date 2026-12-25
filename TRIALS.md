@@ -26,7 +26,7 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 4 | One sketch was not understood without an explanation. | open: see 9 |
 | 5 | The agent named the next prototype, then stopped without making it or asking. | approved: see 14 |
 | 6 | After the first trial, the agent did not ask what the owner did or found hard. | open |
-| 7 | Every page opened alone. | held |
+| 7 | Every page opened alone until the third set of sketches, which lost its pictures away from its folder. The one-file rule is in `paper-prototype`, not `thumbnails`. | open: add the rule to `thumbnails` |
 | 8 | The owner could not tell apart the test instructions, the stand-in controls, the scene and the prototype's own controls. | open |
 | 9 | Sketches had the right roughness, but some did not say what made them different. Each could say in one line what the person does differently, with the same example in all. | open |
 | 10 | The facilitator thought a result was wrong and unnoticed. The owner had intended it. | withdrawn |
@@ -38,5 +38,6 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 16 | The agent's report left out what the personas made. It was only in a linked file. | open |
 | 17 | Personas wrote plans and never used the prototype. The owner had to imagine the results. The facilitator's request did not ask for use either. | open: with 12, author personas build in a usable version and see each result, and the owner can play what they made |
 | 18 | The owner could not tell where learnings were kept. Records were outside version control. No skill says where to keep them. | open |
+| 19 | The next sketches used the real place, showed one moment in all four, and gave each a one-line action and a cost. The test control sat apart from the scene. | open: does this settle 8 and 9? Ask the owner |
 
 **Limits so far:** One owner and one idea. The facilitator wrote two of the owner's messages, which the owner approved. The persona findings are guesses, because nobody used the prototype.
