@@ -1,6 +1,6 @@
 ---
 name: thumbnails
-description: Sketch several small, rough and different directions for a product, feature or game idea, so the owner can pick one before any detail. Use when an idea could go several ways, or the user asks for thumbnail sketches or options; skip when the direction is chosen (use Paper Prototype).
+description: Sketch several small, rough and different directions for an idea, such as a product, service, feature or experience, so the owner can pick one before any detail. Use when an idea could go several ways, or the user asks for thumbnail sketches or options; skip when the direction is chosen (use Paper Prototype).
 ---
 
 # Thumbnails

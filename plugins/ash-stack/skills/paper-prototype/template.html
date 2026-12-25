@@ -31,25 +31,25 @@
 
   <!-- Example cards. Replace them. See cards.md. -->
   <section class="card" id="card-1">
-    <h1>Pip's Lobby</h1>
-    <div class="box">You are here. One empty seat.</div>
-    <button data-go="card-2">Invite a friend</button>
-    <button>Play alone</button>
-    <div class="notes">The friend is already online.</div>
+    <h1>Book a repair visit</h1>
+    <div class="box">Next free visit: Tuesday, 10:00</div>
+    <button data-go="card-2">Request this time</button>
+    <button>See other times</button>
+    <div class="notes">This is the only free visit this week.</div>
   </section>
 
   <section class="card" id="card-2">
-    <h1>Waiting for Sam…</h1>
-    <div class="box">Sam has not answered yet.</div>
-    <button data-go="card-3">Keep waiting</button>
-    <button data-go="card-1">Cancel</button>
+    <h1>Request sent</h1>
+    <div class="box">We will confirm your visit soon.</div>
+    <button data-go="card-3">Wait for an answer</button>
+    <button data-go="card-1">Cancel request</button>
     <div class="notes">Leave a real pause before card 3.</div>
   </section>
 
   <section class="card" id="card-3">
-    <h1>Sam is here!</h1>
-    <div class="box">Both seats are full.</div>
-    <button data-go="card-1">Leave</button>
+    <h1>Your visit is booked</h1>
+    <div class="box">Tuesday, 10:00. Kim will come to you.</div>
+    <button data-go="card-1">Cancel visit</button>
     <div class="notes">The goal is met here.</div>
   </section>
 
@@ -63,7 +63,7 @@
   <section id="operator" hidden>
     <h2>Operator sheet</h2>
     <table><thead><tr><th>On</th><th>If they press</th><th>Show</th></tr></thead><tbody id="sheet"></tbody></table>
-    <h2><label for="log">Play log</label></h2>
+    <h2><label for="log">Session log</label></h2>
     <p>Copy this before you close or reload the page.</p>
     <textarea id="log"></textarea>
   </section>
@@ -83,7 +83,7 @@
     $('operator').hidden = !operator;
     $('toggle').setAttribute('aria-pressed', operator);
   }
-  // shortcut: the log lives only in the page, save it to storage if play sessions get long
+  // shortcut: the log lives only in the page, save it to storage if sessions get long
   const log = line => { $('log').value += line + '\n'; };
   function gap(what) {
     log(`GAP ${current.id}: ${what}`);

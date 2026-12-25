@@ -11,4 +11,4 @@
 5. The owner chooses: go again, move up, go back, or stop. `intent-log` records the choice and the reason.
 
 **Stop:** The owner stops, or no open question needs another pass. Return the last version, the decisions and the open questions, ready for `spec-builder`.
-**Guardrails:** Name the question before each pass. Change nothing during a play. Do not add fidelity to fix a confusing idea.
+**Guardrails:** Name the question before each pass. Change nothing during a session. Do not add fidelity to fix a confusing idea.

@@ -13,7 +13,7 @@ Use [Domain Design](plugins/ash-stack/skills/recipe-book/recipes/domain-design.m
 
 Use [Persona Test](plugins/ash-stack/skills/persona-test/SKILL.md) to simulate a first encounter with a fresh participant. It requires a runtime that can omit parent history. Try `$ash-stack:persona-test Give a first-time player the opening screen and see what they do next.`
 
-Use [Paper Prototype](plugins/ash-stack/skills/paper-prototype/SKILL.md) to try an idea before any code. Try `$ash-stack:paper-prototype Let me play the invite flow before we build it.`
+Use [Paper Prototype](plugins/ash-stack/skills/paper-prototype/SKILL.md) to try an idea before any code. Try `$ash-stack:paper-prototype Let me try the booking flow before we build it.`
 
 Skills follow the [style note](plugins/ash-stack/STYLE.md): simplified technical English and about 250 words or fewer. Parked ideas are in [BACKLOG.md](BACKLOG.md).
 
