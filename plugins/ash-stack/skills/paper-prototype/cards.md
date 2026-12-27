@@ -36,15 +36,15 @@ Never claim media that no tool made.
 
 ## Template
 
-When HTML suits the idea, copy [template.html](template.html) to `previs/<short name>/paper.html` and replace the example cards. The page is plain HTML, so it needs no server. It works as follows:
+When HTML suits the idea, copy [template.html](template.html) to `previs/<short name>/paper-1.html` and replace the example cards. Number each new version and keep the old ones. The page is plain HTML, so it needs no server. It works as follows:
 
 - Each `<section class="card" id="card-N">` is a card. The first one opens first.
 - `data-go="card-2"` on a button leads to that card. A button without it is logged as a gap.
 - Put a button inside `<div class="notes">` for an action that the participant must think of. Only the operator sees it.
 - To use a picture as a card, put an `<img>` in the card. Add buttons under it only for choices that would be visible.
 - **I want to do something else** takes any free answer and logs it. The operator then picks the matching card, or logs a gap.
-- `paper.html?operator` adds a view of every card, its notes and each action. Do not give that address to a participant. The sheet is built from the cards, so it stays correct.
+- `paper-1.html?operator` adds a view of every card, its notes and each action. Do not give that address to a participant. The sheet is built from the cards, so it stays correct.
 - Printing gives one card per page, without notes.
-- `paper.html?only#card-2` shows one card with nothing around it. Take persona screenshots from that address.
+- `paper-1.html?only#card-2` shows one card with nothing around it. Take persona screenshots from that address.
 
 If people open a file, give them one self-contained file. Copy it alone into an empty folder and try it there. Check that the content appears and the first action works. Click through every action once before you hand it over. In the operator view, fix each action marked "no card", or keep it as a known gap. When someone uses the page alone, ask them to copy the session log back to you.
