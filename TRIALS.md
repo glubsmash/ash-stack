@@ -49,5 +49,6 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 27 | The owner wants personas to operate the prototype themselves. If they cannot, the agent must say so loudly, so that it can be fixed. The owner can accept less. | open: settles the question in 24 |
 | 28 | The prototype reset during the owner's own trial and lost their work. | open: a prototype for making things must keep the work, or say clearly that it does not |
 | 29 | The owner asked for a clear end to the trial. The idea can go on after the skills have what they need. | open |
+| 30 | When asked, the agent studied five existing cases in the project. They showed several distinctions that the invented scenes had missed. It could have done this at the start. | open: evidence for 26 |
 
 **Limits so far:** One owner and one idea. The facilitator wrote two of the owner's messages, which the owner approved. The persona findings are guesses. In the first round nobody used the prototype, and in the second the agent used it for them.
