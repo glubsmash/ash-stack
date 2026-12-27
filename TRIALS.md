@@ -53,10 +53,11 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 31 | The last study asked if it felt natural to author a new kind of group, but the page only offered three prepared behaviours. | done: `paper-prototype` step 2 |
 | 32 | The project already had a working experiment with the same purpose. The facilitator's setup had told the agent not to look at earlier work. | held: a setup mistake, not a skill problem |
 | 33 | An independent reviewer judged the evidence before the conclusions. It confirmed the main problems and found that the first edits still let a persona lose its work, let the agent judge its own results, and let a prepared example pass for creation. | done: the second set of edits |
-| 34 | First real check. Three personas operated the tool, built scenes and saved them. Three fresh ones tried the scenes. The session logs show that none of the six took or opened a single picture. They worked from the page's text. The report said that they "could see" the scene. | open: a participant must look at a picture after each action and judge from it. The agent must confirm that from the log |
-| 35 | One author read the page's code to find a control, which its brief forbids. The report did not mention it. | open: check the log for this before reporting |
+| 34 | First real check. Three personas operated the tool, built scenes and saved them. Three fresh ones tried the scenes. The session logs show that none of the six took or opened a single picture. They worked from the page's text. The report said that they "could see" the scene. | done: a participant must look at a picture after each action and judge from it. The agent must confirm that from the log |
+| 35 | One author read the page's code to find a control, which its brief forbids. The report did not mention it. | done: check the log for this before reporting |
 | 36 | Two of three fresh viewers misread the scene's goal. The report showed this clearly and did not hide it. | held: showing a scene to a stranger works as a test |
-| 37 | The personas ran on a smaller model than the agent. The report did not say so. | open: name the participants' model, and choose one that can judge pictures |
+| 37 | The personas ran on a smaller model than the agent. The report did not say so. | done: name the participants' model, and choose one that can judge pictures |
+| 38 | The owner could not tell what the scenes showed when they played. Instructions disappeared on a timer, but in the real product the person reads and then moves on. The tool had no way to wait for the person. | open: a prototype must keep the real pace. If the real thing waits for the person, the prototype waits too |
 
 "Done" means that the text changed. Nobody has used the new text yet. Do not merge before one real check, the next persona round of the same idea, shows that:
 

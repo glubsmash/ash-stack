@@ -32,9 +32,9 @@ Send the output of `show` as the next observation. Attach the image directly whe
 
 ## Operate and record
 
-Let the participant operate working material itself. Stage a self-contained page with `python3 scripts/persona.py show page.html`, which copies it under a neutral name. Check that nothing visible, including the page title, names the study. Confirm that the participant has a browser it can use. If it has none or replies BLOCKED, stop and tell the owner what is missing and what the result could not show. Continue as operator only when the owner accepts that. Add `view: page`, and `operator: participant` or `operator: parent`, to `conditions`.
+Let the participant operate working material itself. Stage a self-contained page with `python3 scripts/persona.py show page.html`, which copies it under a neutral name. Check that nothing visible, including the page title, names the study. Confirm that the participant has a browser it can use and a model that can judge pictures. Try one participant before you start the rest. If it cannot operate, cannot see pictures or replies BLOCKED, stop and tell the owner what is missing and what the result could not show. Continue as operator only when the owner accepts that. Add `view: page`, and `operator: participant` or `operator: parent`, to `conditions`.
 
-In every session, record each action and its visible result. Stop on done, quit, the limit or a block. If the participant cannot start, report the session as unrun. The staged page is a copy, so save what the participant made before you close it.
+In every session, record each action and its visible result. Stop on done, quit, the limit or a block. If the participant cannot start, report the session as unrun. Afterwards, read the participant's own session log. Confirm that it opened pictures after its actions, watched the final result and did not read the page's text or code. If you cannot confirm this, say so first in the report, and do not say that it saw anything. The staged page is a copy, so save what the participant made before you close it.
 
 When the parent operates, for each act, perform only the authorised action in a safe test environment. Send the resulting user-facing observation alone via followup_task on the same agent. Never paste a transcript or tool dump. Stop when feedback is unavailable. Mark blocked actions explicitly.
 
