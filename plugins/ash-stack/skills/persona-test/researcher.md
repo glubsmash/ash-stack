@@ -34,7 +34,7 @@ Send the output of `show` as the next observation. Attach the image directly whe
 
 When there is a working page, let the participant operate it. Stage a self-contained page with `python3 scripts/persona.py show page.html`, which copies it under a neutral name. Check that nothing visible, including the page title, names the study. Try the exact version that each participant will get. Remove prompts and controls that give help the real person would not have. If you keep one, say what it gives away. Confirm that the participant has a browser it can use and a model that can judge pictures. Use the lowest reasoning effort that can do the job. Try one participant before you start the rest. If it cannot operate, cannot see pictures or replies BLOCKED, stop and tell the owner what is missing and what the result could not show. Continue as operator only when the owner accepts that. Add `view: page`, and `operator: participant` or `operator: parent`, to `conditions`.
 
-In every session, record each action and its visible result. Stop on done, quit, the limit or a block. If the participant cannot start, report the session as unrun. The staged page is a copy, so save what the participant made before you close it.
+In every session, record each action and what the participant experienced. Stop on done, quit, the limit or a block. If the participant cannot start, report the session as unrun. The staged page is a copy, so save what the participant made before you close it.
 
 When a participant operated a page, read its own session log afterwards. Confirm that it opened pictures after its actions, watched the final result and did not read the page's text or code. If you cannot confirm this, say so first in the report, and do not say that it saw anything.
 
