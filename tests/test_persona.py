@@ -80,3 +80,4 @@ class PersonaTest(unittest.TestCase):
             self.assertTrue(message.startswith("Use this page."))
             self.assertNotIn("confusing", message)
             self.assertEqual([p.name for p in staged.parent.iterdir()], ["view.html"])
+            self.assertEqual(staged.read_bytes(), page.read_bytes())

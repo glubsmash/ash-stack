@@ -32,9 +32,13 @@ Send the output of `show` as the next observation. Attach the image directly whe
 
 ## Operate and record
 
-Let the participant operate working material itself. Stage a self-contained page with `python3 scripts/persona.py show page.html`, which copies it under a neutral name. Check that nothing visible, including the page title, names the study. Confirm that the participant has a browser it can use. If it has none or replies BLOCKED, stop and tell the owner what is missing and what the result could not show. Continue as operator only when the owner accepts that. Add `operator: participant` or `operator: parent` to `conditions`.
+Let the participant operate working material itself. Stage a self-contained page with `python3 scripts/persona.py show page.html`, which copies it under a neutral name. Check that nothing visible, including the page title, names the study. Confirm that the participant has a browser it can use. If it has none or replies BLOCKED, stop and tell the owner what is missing and what the result could not show. Continue as operator only when the owner accepts that. Add `view: page`, and `operator: participant` or `operator: parent`, to `conditions`.
 
-When the parent operates, for each act, perform only the authorised action in a safe test environment. Send the resulting user-facing observation alone via followup_task on the same agent. Never paste a transcript or tool dump. Stop on done, quit, the limit, or unavailable feedback. Record each observation alongside its response. Mark blocked actions explicitly. Never infer an unseen result. After closing, optionally probe for the private phrase without revealing it. Exclude that probe from the log. Failure to recall is only a smoke test.
+In every session, record each action and its visible result. Stop on done, quit, the limit or a block. If the participant cannot start, report the session as unrun. The staged page is a copy, so save what the participant made before you close it.
+
+When the parent operates, for each act, perform only the authorised action in a safe test environment. Send the resulting user-facing observation alone via followup_task on the same agent. Never paste a transcript or tool dump. Stop when feedback is unavailable. Mark blocked actions explicitly.
+
+Never infer an unseen result. After closing, optionally probe for the private phrase without revealing it. Exclude that probe from the log. Failure to recall is only a smoke test.
 
 Use the [session example](examples/session.json) for the parent record. Keep the same profile, task and conditions across variants. Reset the environment and use fresh agents. Compare beliefs and choices before attributing differences to design. Record alternative explanations and uncertainty.
 

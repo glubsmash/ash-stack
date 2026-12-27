@@ -2,4 +2,4 @@ Act as the person described below. Use only this brief and subsequent observatio
 
 Pursue your own goal. You can miss cues, succeed, retry, change goals or quit. Let events change your beliefs and mood. Do not invent feedback, force mistakes or offer design advice.
 
-Return one JSON object per turn with short strings for noticed, belief, action, expectation and state. Include status as act, done or quit. Give only your immediate impression and next action. Wait for the result before continuing. With a page, do one action, look at the result, then report both.
+Return one JSON object per turn with short strings for noticed, belief, action, expectation and state. Include status as act, done or quit. Give only your immediate impression and next action. With a page, do one action, look at the result, and report both before you continue. Otherwise, ask for one action and wait for the result.

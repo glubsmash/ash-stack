@@ -19,9 +19,9 @@ People must see at a glance which is which:
 2. **Stand-ins.** Controls that act for the world, such as "the customer arrives". Put them in one marked area outside the idea, and name what they stand in for.
 3. **The prototype.** Instructions, restart and log. Keep them outside both.
 
-When people make something and then try it, give making and trying separate views.
+If making and trying are hard to tell apart, give them separate views.
 
-If people make things in the prototype, keep their work when they switch or reload. If you cannot, warn them before they start.
+If people make things in the prototype, keep their work when they switch or reload, or warn them before anything discards it. When someone else must open the result, let people save it and open it again.
 
 ## Medium
 
