@@ -60,8 +60,12 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 38 | The owner could not tell what the scenes showed when they played. Instructions disappeared on a timer, but in the real product the person reads and then moves on. The tool had no way to wait for the person. | done: a prototype must keep the real pace. If the real thing waits for the person, the prototype waits too |
 | 39 | One persona ran under the new rules. Its session log shows 59 pictures opened, no reading of the page's text or code, and a full playback of its own scene. The agent checked the log itself and named the model. | held: trying one participant first and checking the log both worked |
 | 40 | The persona saw a weakness in its own scene, accepted it and stopped. It changed cards while building, but nothing after watching. | open: watch for this in the next run |
+| 41 | Full round: three authors and three viewers, all on low reasoning effort. All six logs show pictures opened and no reading of the page's text or code. Low effort was enough. | open: use the lowest effort that can do the job, and report it with the model |
+| 42 | One of three authors watched its scene, changed it and watched it again. The other two were satisfied at once. | held: one real revision after watching |
+| 43 | One of three viewers misread the scene. The scene asked for an action that the tool had no control for, so the viewer did another job. The report led with this. | held: a stranger found what the author missed |
+| 44 | The two viewers who understood had help. The test buttons, and in one scene the prompt, named the jobs. The report did not say so. | open: the card guide already forbids this. The agent did not apply it to the viewer's page |
 
-"Done" means that the text changed. Only one persona has used the new text. Do not merge before one real check, the next persona round of the same idea, shows that:
+"Done" means that the text changed. Do not merge before one real check, the next persona round of the same idea, shows that:
 
 1. A persona operates the tool itself, or the agent says at once that it cannot.
 2. The persona builds, revises and watches its own scene.
@@ -71,5 +75,7 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 **First attempt: not passed.** Personas operated the tool, but never saw it (34). Points 2 and 3 need a new run.
 
 **One-persona run:** point 1 passed. Point 2 is partly met (40). Points 3 and 4 have not been tried.
+
+**Full round:** points 1 and 2 passed. Point 3 is partly met (43, 44). Point 4 is for the owner.
 
 **Limits so far:** One owner and one idea. The facilitator wrote two of the owner's messages and part of a third, which the owner approved. It also repaired one page, found the early-input case and showed the owner a hidden feature. The persona findings are guesses. In the first round nobody used the prototype, and in the second the agent used it for them.
