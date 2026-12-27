@@ -75,7 +75,7 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 3. Someone who has not seen the idea can explain the user's goal and what happened. **Not met.** Two of three could, but the controls helped them (43, 44).
 4. The owner can open a saved example, play it and change it. The agent checked saving and opening. The owner reported no problem.
 
-The owner chose to merge with point 3 not met. The review also found that point 3 asks the wrong question (46). The next round should ask what a viewer's account shows about the tool, without help from the controls.
+The owner approved the merge after being told that point 3 was only partly met. The review also found that point 3 asks the wrong question (46). The next round should ask what a viewer's account shows about the tool, without help from the controls.
 
 **What this does not show:** The facilitator asked for several of the improvements before the skills contained them. A fresh agent that follows only the skills may not do as well.
 
