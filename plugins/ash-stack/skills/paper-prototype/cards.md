@@ -16,7 +16,7 @@ Never put a hint, a label for the reader or the test question on the card itself
 People must see at a glance which is which:
 
 1. **The idea.** Everything that would exist in the finished thing.
-2. **Stand-ins.** Controls that act for the world, such as "the customer arrives". Put them in one marked area outside the idea, and name what they stand in for.
+2. **Stand-ins.** Controls that act for the world, such as "the customer arrives". Put them in one marked area outside the idea, and name what they stand in for. They offer the actions people really have, and never name the steps of the task.
 3. **The prototype.** Instructions, restart and log. Keep them outside both.
 
 If making and trying are hard to tell apart, give them separate views.

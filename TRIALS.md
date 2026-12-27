@@ -64,7 +64,7 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 42 | One of three authors watched its scene, changed it and watched it again. The other two were satisfied at once. | held: one real revision after watching |
 | 43 | One of three viewers misread the scene. The scene asked for an action that the tool had no control for, so the viewer did another job. The report led with this. | held: a stranger found what the author missed |
 | 44 | The two viewers who understood had help. The test buttons, and in one scene the prompt, named the jobs. The report did not say so. | open: the card guide already forbids this. The agent did not apply it to the viewer's page |
-| 45 | The test controls named the steps of the scenario ("fetch", "stock") instead of the actions people really have, such as pick up and place. The owner said that this undermines the test, and that the participants needed the right building blocks first. | open: stand-in controls must offer the real actions, not the steps of the answer |
+| 45 | The test controls named the steps of the scenario ("fetch", "stock") instead of the actions people really have, such as pick up and place. The owner said that this undermines the test, and that the participants needed the right building blocks first. | done: stand-in controls must offer the real actions, not the steps of the task |
 | 46 | The agent and the facilitator judged the tool by whether each scene made sense to a viewer. The owner's question was whether the tool lets authors make scenes that make sense. | open: say which one a result is about |
 
 "Done" means that the text changed. Do not merge before one real check, the next persona round of the same idea, shows that:
