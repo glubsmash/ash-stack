@@ -69,3 +69,14 @@ class PersonaTest(unittest.TestCase):
             self.assertEqual(staged.read_bytes(), b"pixels")
             with self.assertRaises(ValueError):
                 api["show"](Path(folder) / "notes.md")
+
+    def test_page_is_staged_to_use(self):
+        with tempfile.TemporaryDirectory() as folder:
+            page = Path(folder) / "confusing-variant.html"
+            page.write_text("<button>Go</button>")
+            message = api["show"](page)
+            staged = Path(message.split("now: ")[1])
+            self.addCleanup(shutil.rmtree, staged.parent)
+            self.assertTrue(message.startswith("Use this page."))
+            self.assertNotIn("confusing", message)
+            self.assertEqual([p.name for p in staged.parent.iterdir()], ["view.html"])

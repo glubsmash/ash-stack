@@ -12,15 +12,16 @@
   .box { border: 2px dashed #555; padding: 1rem; margin: 1rem 0; text-align: center; }
   button { font: inherit; color: inherit; background: #fff; border: 2px solid #222; border-radius: 8px 4px 9px 5px; padding: .5rem 1rem; margin: .25rem .25rem .25rem 0; cursor: pointer; }
   button:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
-  .notes, #operator, details { font: .95rem/1.5 system-ui, sans-serif; }
+  .notes, .frame, .frame button { font: .95rem/1.5 system-ui, sans-serif; }
+  .frame { border-top: 2px dashed #555; }
   .notes { background: #fff3b0; padding: .5rem 1rem; }
   table { border-collapse: collapse; width: 100%; background: #fff; }
   th, td { border: 1px solid #777; padding: .4rem; text-align: left; }
   textarea { width: 100%; min-height: 10rem; box-sizing: border-box; font: inherit; }
-  [hidden], .only nav, .only #status, .only details { display: none !important; }
+  [hidden], .only .frame { display: none !important; }
   @media print {
     body { background: #fff; }
-    nav, #status, #operator, details, .notes { display: none !important; }
+    .frame, .notes { display: none !important; }
     .card, .card[hidden] { display: block !important; }
     .card + .card { break-before: page; }
   }
@@ -55,7 +56,8 @@
   </section>
 
 </main>
-<main>
+<main class="frame">
+  <p>Prototype controls. These are not part of the idea.</p>
   <p id="status" role="status"></p>
   <nav>
     <button id="other">I want to do something else</button>

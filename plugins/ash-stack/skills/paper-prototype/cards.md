@@ -11,6 +11,18 @@ A card is one thing the participant meets: a screen, a message, a page, a sound,
 
 Never put a hint, a label for the reader or the test question on the card itself. A button must not repeat the task's words. Leave out targets, scores and arrows that show the right answer, unless they belong to the idea.
 
+## Keep three things apart
+
+People must see at a glance which is which:
+
+1. **The idea.** Everything that would exist in the finished thing.
+2. **Stand-ins.** Controls that act for the world, such as "the customer arrives". Put them in one marked area outside the idea, and name what they stand in for.
+3. **The prototype.** Instructions, restart and log. Keep them outside both.
+
+When people make something and then try it, give making and trying separate views.
+
+If people make things in the prototype, keep their work when they switch or reload. If you cannot, warn them before they start.
+
 ## Medium
 
 Use whatever this agent can make that brings the participant closest to the idea. Mix them freely. Spend the effort on what the person must judge.

@@ -63,12 +63,15 @@ def brief(profile, start, private):
 
 
 def show(image):
-    """Copy an image away from telling names and neighbouring files."""
+    """Copy an image or page away from telling names and neighbouring files."""
     source = Path(image)
-    if source.suffix.lower() not in (".png", ".jpg", ".jpeg", ".webp", ".gif"):
-        raise ValueError("unsupported image type")
+    page = source.suffix.lower() == ".html"
+    if not page and source.suffix.lower() not in (".png", ".jpg", ".jpeg", ".webp", ".gif"):
+        raise ValueError("unsupported file type")
     staged = Path(tempfile.mkdtemp()) / ("view" + source.suffix.lower())
     shutil.copyfile(source, staged)
+    if page:
+        return "Use this page. It is what is in front of you now: " + str(staged)
     return "Look at this image. It is what is in front of you now: " + str(staged)
 
 
