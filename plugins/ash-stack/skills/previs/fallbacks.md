@@ -12,7 +12,7 @@ Use the first method that this agent can make. The board records the method for 
 | Impact map | Structure | [Impact Mapper](../impact-mapper/SKILL.md) as Mermaid | A table | |
 | Touch map | Structure | The [Touch Plan](../touch-plan/SKILL.md) table. Add Mermaid only when connections branch or overlap. | | |
 | Wireframe or mockup | Tools and UI | A rough HTML page on the board | A text wireframe on the board | |
-| Interactive prototype | Tools and UI | The `prototype` skill, when it is installed | A clickable HTML page | A wireframe for each state |
+| Interactive prototype | Tools and UI | [Paper Prototype](../paper-prototype/SKILL.md), linked from the board | A wireframe for each state | |
 | Clip | Any | [Clip Proof](../clip-proof/SKILL.md) | Still frames | A step list |
 
 ## Rules

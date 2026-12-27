@@ -1,6 +1,6 @@
 ---
 name: recipe-book
-description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, a change to an authored asset, seeing an idea before a spec, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, hardening work from corrections, reviewing usability or regressions, testing proposals, comparing designs, checking independent learning, auditing assumptions, or diagnosing feedback; skip when one skill handles the task."
+description: "Check whether a saved recipe fits the task, and run it. Use at the start of a task that looks like a known workflow: status check, merge readiness, plain-language explanation, handoff, issue for the next worker, pre-merge review, scoped change, a change to an authored asset, seeing an idea before a spec, trying and iterating on a prototype, shaping a structure, decisions for the user, modeling a gameplay domain, verifying a game mechanic, hardening work from corrections, reviewing usability or regressions, testing proposals, comparing designs, checking independent learning, auditing assumptions, or diagnosing feedback; skip when one skill handles the task."
 ---
 
 # Recipe Book
@@ -26,6 +26,7 @@ For participant work, delegate isolation, profiles, session records and evidence
 - **Scoped Change.** "Proceed, keep scope tight, preserve existing behavior." `recipes/scoped-change.md`
 - **Authored Change.** An agent changes something a person authors in a tool, such as an Animator or a graph. `recipes/authored-change.md`
 - **Idea Pitch.** See an idea as a pack of visuals before deciding it needs a spec. `recipes/idea-pitch.md`
+- **Prototype Loop.** Try an idea, review it and improve it, from thumbnails to a working prototype, before a spec. `recipes/prototype-loop.md`
 - **Decision Batch.** Several decisions for the user, or "I can't answer a list of questions". `recipes/decision-batch.md`
 - **Explain.** A plain-language explanation of a PR, issue or result; "I don't understand". `recipes/explain.md`
 - **Handoff.** Move work to a new lead or chat. `recipes/handoff.md`
