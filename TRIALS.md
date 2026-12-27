@@ -57,7 +57,7 @@ The idea is an authoring tool. The facilitator passes messages both ways. The sk
 | 35 | One author read the page's code to find a control, which its brief forbids. The report did not mention it. | done: check the log for this before reporting |
 | 36 | Two of three fresh viewers misread the scene's goal. The report showed this clearly and did not hide it. | held: showing a scene to a stranger works as a test |
 | 37 | The personas ran on a smaller model than the agent. The report did not say so. | done: name the participants' model, and choose one that can judge pictures |
-| 38 | The owner could not tell what the scenes showed when they played. Instructions disappeared on a timer, but in the real product the person reads and then moves on. The tool had no way to wait for the person. | open: a prototype must keep the real pace. If the real thing waits for the person, the prototype waits too |
+| 38 | The owner could not tell what the scenes showed when they played. Instructions disappeared on a timer, but in the real product the person reads and then moves on. The tool had no way to wait for the person. | done: a prototype must keep the real pace. If the real thing waits for the person, the prototype waits too |
 
 "Done" means that the text changed. Nobody has used the new text yet. Do not merge before one real check, the next persona round of the same idea, shows that:
 

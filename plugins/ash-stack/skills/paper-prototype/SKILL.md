@@ -5,7 +5,7 @@ description: Make a rough version of an idea, such as a product, service, tool o
 
 # Paper Prototype
 
-Previs is looked at. A paper prototype is used. Keep the words, choices, order and consequences real. Use the simplest substitute for everything else.
+Previs is looked at. A paper prototype is used. Keep the words, choices, order, pace and consequences real. If the real thing waits for the person, the prototype waits too. Use the simplest substitute for everything else.
 
 1. **Agree on the job.** Study what exists now, with a real example if there is one. In one short message, name who takes part, the job they came to do, what worries them most and what would prove the idea wrong. The worry is the person's, not the risk of building it. Mark guesses. If the owner has already agreed, start. Ask only if the answer changes the trial.
 2. **Make the cards.** Follow the [card guide](cards.md). Take one goal from start to end, with mistakes, waiting and dead ends. Let the person meet their worry, and any protection from it. Remove anything that gives away the answer: they must judge the result themselves. If people will create something, let them create it, with enough parts to make what you did not plan. Picking from prepared results does not test that. Say what you left out.
