@@ -27,6 +27,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | A result lacks context to show what happened | [Human Mode](../human-mode/SKILL.md) |
 | A claim needs support | [Evidence Mapper](../evidence-mapper/SKILL.md) |
 | A claim must survive an attack | [Interrogate](../interrogate/SKILL.md) |
+| Work needs scoring, or improving round by round until it meets a bar | [Council](../council/SKILL.md) |
 | A check depends on timing or choices | [Journey Verifier](../journey-verifier/SKILL.md) |
 | Pacing or order changes the effect | [Beat Planner](../beat-planner/SKILL.md) |
 | Work is slow, costly or off course | [Workflow Reset](../workflow-reset/SKILL.md) |
@@ -47,6 +48,7 @@ Match the situation to one skill, read it, and follow it within the user's scope
 **Close calls**
 - Human Mode observes what happened. Evidence Mapper assesses support. Journey Verifier designs the journey check.
 - Evidence Mapper finds support. Interrogate tries to break.
+- Interrogate attacks a claim and fixes nothing. Council scores the work and improves it. Persona Test simulates the people who use it.
 - In My Words shows the agent's reading before it acts. Gap Finder repairs a misreading after it happened. What Am I Saying sharpens the user's draft.
 - Impact Mapper traces effects of a change. Gap Finder checks what was meant.
 - Touch Plan says how the change is made. Impact Mapper says what it affects.
