@@ -13,8 +13,10 @@
    - **Check:** see whether people can use it without help.
    - **Settle:** stop, and record the decision and the open questions. A spec can follow.
 
+   After two passes on details, use [Big Picture](../../big-picture/SKILL.md) before another. If the question is whether someone can use it, watch a fresh participant try the whole job as soon as possible. Do not wait for the details to settle.
+
    Any direction can return to a sketch or move up to a more finished version.
 4. Update the project's design record, or start one at `previs/<short name>/README.md`: what is decided, what was tried, what is still a guess, what comes next, and links to the versions behind each decision. Tell the owner where it is and whether it is in version control.
 
 **Stop:** The owner stops, or no open question needs another pass. Return the last version, the decisions and the open questions, ready for `spec-builder`.
-**Guardrails:** Name the question before each pass. Change nothing during a session. Do not add fidelity to fix a confusing idea.
+**Guardrails:** Name the question before each pass. Change nothing during a session. Do not add fidelity to fix a confusing idea. Reconsider the idea if the person cannot see how the parts serve their goal.

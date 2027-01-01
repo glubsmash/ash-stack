@@ -1,5 +1,6 @@
 {
   "name": "ash-stack",
+  "description": "Skills for shaping work, checking the whole result and testing game rules.",
   "owner": { "name": "Ash Curkpatrick" },
   "plugins": [
     {

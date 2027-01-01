@@ -4,7 +4,7 @@ Ash Stack provides small skills for shaping work. Each skill is short and can be
 
 | Plugin | Skills |
 |---|---|
-| `ash-stack` (core) | Baton Pass, Beat Planner, Gatekeeper, Spec Builder, Previs, Thumbnails, Paper Prototype, Oops Log, Tripwire Maker, Evidence Mapper, Gap Finder, Touch Plan, Impact Mapper, Human Mode, Persona Test, Journey Verifier, Workflow Reset, Intent Log, Interrogate, Council, Deep Council, Council Audit, In My Words, What Am I Saying, Ashlop, Illustrate, Picture It, Mum Mode, Spring Clean, Recipe Book, Create Recipe, Clip Proof, Teach Back, Problem Lab |
+| `ash-stack` (core) | Baton Pass, Beat Planner, Gatekeeper, Spec Builder, Previs, Thumbnails, Paper Prototype, Oops Log, Tripwire Maker, Evidence Mapper, Gap Finder, Touch Plan, Impact Mapper, Human Mode, Persona Test, Journey Verifier, Big Picture, Workflow Reset, Intent Log, Interrogate, Council, Deep Council, Council Audit, In My Words, What Am I Saying, Ashlop, Illustrate, Picture It, Mum Mode, Spring Clean, Recipe Book, Create Recipe, Clip Proof, Teach Back, Problem Lab |
 | `ash-stack-games` | Scene Check, Derive Rules, Domain Contract, Apply Rules, Test Scenario, Test Lock, Test Environment, Asset Touch |
 
 The `recipe-book` skill holds saved paths through several skills for a known workflow. It has 21 recipes (Close and Harden, Orient, Merge Readiness, Scoped Change, Authored Change, Idea Pitch, Prototype Loop, Decision Batch, Explain, Pre-Merge Review, Handoff, Issue for Next Worker, Design Refinement, Domain Design, Games Verify, Experience Review, Proposal Pressure Test, Design Bake-Off, Learning Journey, Assumption Audit, and Feedback Diagnosis). Domain Design and Games Verify need `ash-stack-games`. Agents check it when a task looks like a known workflow. Use `create-recipe` to write a new one.
@@ -18,6 +18,8 @@ Use [Paper Prototype](plugins/ash-stack/skills/paper-prototype/SKILL.md) to try 
 Use [Council](plugins/ash-stack/skills/council/SKILL.md) to improve work until blind judges from three providers agree it meets your bar. It needs a runtime that can start agents from other providers. The method follows Theo Browne's [council](https://github.com/t3dotgg/tstack) and hill climb. Try `$ash-stack:council Get this landing page to a 9.`
 
 Use [Deep Council](plugins/ash-stack/skills/deep-council/SKILL.md) to keep approvals across revisions and audit the review. Try `$ash-stack:deep-council Compare these sketches and improve the clearest one.`
+
+Use [Big Picture](plugins/ash-stack/skills/big-picture/SKILL.md) to check the whole result. Try `$ash-stack:big-picture We keep improving the controls. Can a new user still tell where to start?`
 
 Use [Council Audit](plugins/ash-stack/skills/council-audit/SKILL.md) to check the review itself. Try `$ash-stack:council-audit Are we asking these sketches to prove too much?`
 

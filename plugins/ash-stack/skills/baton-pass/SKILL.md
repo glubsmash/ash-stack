@@ -9,7 +9,7 @@ Hand the work to a new chat so the next lead can continue without losing what ma
 
 **Settings.** Take these from the call: receiver model and effort, new chat or baton file only, handoff interval, notes to include. Ask once for anything missing. If unanswered, use the current agent's model and effort, 60 active minutes, and a new chat. Offer a handoff when the interval passes or context runs short.
 
-1. **Write the baton.** Save what the next lead needs to `.ash/baton.md`, and do not commit it. Include the outcome, settled decisions, what is done and verified, open questions, the next step and any guardrails (use `.ash/intent.md` if it exists). Note any temporary change you made that is not yet undone. Leave out the rest.
+1. **Write the baton.** Save it to `.ash/baton.md`. Do not commit it. Start with the user's original job and latest feedback. Use `.ash/intent.md` if it exists. Distinguish the user's decisions from the agent's choices. Say what someone tried, what you verified and what remains uncertain. Include guardrails, limits on further attempts and any temporary changes still in place. Give the next useful step and the evidence behind it. Link to details. Leave out the rest.
 2. **Open the new chat** with a short prompt that points to the baton, within existing authorization. If the user chose file only, give the path instead. If the chat cannot be opened or cannot see the file, put the baton in the prompt.
 3. **Confirm it started** and give the user the chat link or ID.
 

@@ -88,3 +88,16 @@ A review of 16 comparisons found 48 judge ballots and no new independent user tr
 **Done.** Council now separates evidence by stage. Deep Council retains approvals and asks an independent auditor to challenge the owner's assumptions.
 
 **Open.** On the next sustained review, track rounds, reopened approvals, review time and later regressions. Compare independent task results before deciding whether the change helped.
+
+## Deep Council trial: repeated corrections
+
+The first blind comparison led to several revisions for the same judges. The comparison count stayed at one. The revisions fixed working faults. The intended user later said they could not tell what the prototype was for.
+
+| Observed | Status |
+|---|---|
+| Several revisions counted as one comparison. | done: check the whole result after two revisions |
+| The judges found faults that affected use. | held: keep the working checks |
+| The user questioned the purpose of the result. | done: revisit the original job before refining details |
+| Earlier reviews had already found a lack of independent use. | done: try the complete job earlier |
+
+**Open.** The trial does not show what caused the problem. Try the revised skills on another task. Check what a fresh participant can do before and after the revisions.
