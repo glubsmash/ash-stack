@@ -80,3 +80,11 @@ The owner approved the merge after being told that point 3 was only partly met. 
 **What this does not show:** The facilitator asked for several of the improvements before the skills contained them. A fresh agent that follows only the skills may not do as well.
 
 **Limits so far:** One owner and one idea. The facilitator wrote two of the owner's messages and part of a third, which the owner approved. It also repaired one page, found the early-input case and showed the owner a hidden feature. The persona findings are guesses. In the first round nobody used the prototype, and in the second the agent used it for them.
+
+## Council review before the Deep Council trial
+
+A review of 16 comparisons found 48 judge ballots and no new independent user trials. Some judges deducted points because sketches could not prove working behaviour.
+
+**Done.** Council now separates evidence by stage. Deep Council retains approvals and asks an independent auditor to challenge the owner's assumptions.
+
+**Open.** On the next sustained review, track rounds, reopened approvals, review time and later regressions. Compare independent task results before deciding whether the change helped.

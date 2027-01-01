@@ -1,18 +1,18 @@
 ---
 name: council
-description: Improve one piece of work round by round, with blind judges from different model providers, until it meets the owner's bar or stops improving. Use when the user says "council", "hill climb", "score this" or "get this to a 9"; skip to break one claim (use Interrogate) or to see how users react (use Persona Test).
+description: Score work or improve it through blind reviews. Use for “council”, “hill climb” or “get this to a 9”.
 ---
 
 # Council
 
-The owner chooses the hill. The judges only say how high the work is.
+Use [Deep Council](../deep-council/SKILL.md) for sustained reviews with independent audits.
 
-1. **Set the hill.** Write who the work is for, what they need, 3 to 5 criteria, what must not change, and a strong example to compare against. Default to a bar of 9/10 and 5 rounds. Get the owner's OK. Before each round, run the tests and other measurable checks.
-2. **Judge blind.** Each round, start three new read-only judges from different providers, or the models the user names. Send each the same brief: the audience, the criteria, and the current version, best version and example under shuffled labels. Hide the bar, the round, past scores and which item is ours. Ask for a score per criterion, evidence for each lost point, and a ranking. If a provider is missing, say so. Never play a judge or invent a score.
-3. **Keep the best.** The first version starts as the best. A new version replaces it only if its checks pass and most judges rank it higher. Otherwise, return to the best.
-4. **Climb.** Wait for every judge. Confirm each finding in the work itself. Fix the confirmed problem that most hurts the person it is for. Reject changes that only chase points or widen the scope. Show the owner what changed. Their taste beats the scores.
-5. **Stop** when every judge gives the best version the bar on every criterion, two rounds bring no better version, the rounds run out, or the owner stops.
+1. **Set the hill.** Get the owner's agreement on the audience, outcome, protected decisions, strong example and three to five criteria. Define what the medium can show. Default to 9/10 and five rounds.
+2. **Judge blind.** Run measurable checks first. Start three fresh read-only judges from different providers each round, or use the requested models. Report missing providers. Never invent a judgement. Give each judge the same brief. Shuffle the current version, best version and example. Hide authorship, the bar, round and past scores.
+3. **Ask for evidence.** Have judges rank the alternatives and score each criterion in half points. Require evidence and consequences before each deduction. A 9 meets the stage's purpose. An 8.5 leaves a minor weakness. An 8 leaves a meaningful weakness. Defer questions the medium cannot answer.
+4. **Climb.** Wait for all judges. Start with the first version. Keep a revision only if checks pass and most judges prefer it. Verify findings. Fix the most consequential problem within scope. Show the owner changes.
+5. **Stop** when all judges clear every criterion, two rounds bring no improvement, rounds run out or the owner stops.
 
-For "score this", run one round and change nothing.
+For “score this”, judge once without edits.
 
-Return the best version, each judge's lowest score per round, rejected findings, and why you stopped. Scores are opinions, not proof that people can use it. Write in the [style note](../../STYLE.md) style.
+Report the best version, each judge's minimum per round, rejected findings, deferred checks and stopping reason. Follow the [style note](../../STYLE.md).

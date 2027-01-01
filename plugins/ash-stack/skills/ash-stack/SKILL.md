@@ -27,7 +27,9 @@ Match the situation to one skill, read it, and follow it within the user's scope
 | A result lacks context to show what happened | [Human Mode](../human-mode/SKILL.md) |
 | A claim needs support | [Evidence Mapper](../evidence-mapper/SKILL.md) |
 | A claim must survive an attack | [Interrogate](../interrogate/SKILL.md) |
-| Work needs scoring, or improving round by round until it meets a bar | [Council](../council/SKILL.md) |
+| A sustained review needs retained approvals and independent audits | [Deep Council](../deep-council/SKILL.md) |
+| A council may be pursuing the wrong goal or asking for the wrong evidence | [Council Audit](../council-audit/SKILL.md) |
+| Work needs a score or a short hill climb | [Council](../council/SKILL.md) |
 | A check depends on timing or choices | [Journey Verifier](../journey-verifier/SKILL.md) |
 | Pacing or order changes the effect | [Beat Planner](../beat-planner/SKILL.md) |
 | Work is slow, costly or off course | [Workflow Reset](../workflow-reset/SKILL.md) |
